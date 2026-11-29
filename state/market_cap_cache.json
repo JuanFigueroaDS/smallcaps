@@ -9564,11 +9564,6 @@
     "market_cap": 200.0,
     "name": "Black Rock Petroleum Co"
   },
-  "BKRRF": {
-    "fetched_at": 1795721350.8283045,
-    "market_cap": 0.0,
-    "name": "Blackrock Silver Corp"
-  },
   "BKSC": {
     "fetched_at": 1795889085.3673048,
     "market_cap": 111155317.1160115,
@@ -10443,10 +10438,5 @@
     "fetched_at": 1795889085.3673048,
     "market_cap": 7597884479.151359,
     "name": "BOK Financial Corp"
-  },
-  "BOLB": {
-    "fetched_at": 1795721350.8283045,
-    "market_cap": 2690000.0,
-    "name": "BOL Bancshares Inc"
   }
 }
