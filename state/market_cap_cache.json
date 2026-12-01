@@ -6744,11 +6744,6 @@
     "market_cap": 1655813018.0,
     "name": "Perenti Ltd"
   },
-  "AUSGF": {
-    "fetched_at": 1795831327.4062474,
-    "market_cap": 717389946.0,
-    "name": "Ausgold Ltd"
-  },
   "AUSI": {
     "fetched_at": 1795889085.3673048,
     "market_cap": 28113831.333333336,
@@ -8615,8 +8610,8 @@
     "name": "Barito Renewables Energy PT Tbk"
   },
   "BENZF": {
-    "fetched_at": 1795889085.3673048,
-    "market_cap": 1355387931.0,
+    "fetched_at": 1796090579.2592332,
+    "market_cap": 1419930243.0,
     "name": "Benz Mining Corp"
   },
   "BEOB": {
@@ -8760,8 +8755,8 @@
     "name": "Bilfinger Se"
   },
   "BFLY": {
-    "fetched_at": 1795889085.3673048,
-    "market_cap": 1548604571.852459,
+    "fetched_at": 1796090580.1667652,
+    "market_cap": 1610120871.937824,
     "name": "Butterfly Network, Inc."
   },
   "BFMHF": {
