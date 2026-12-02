@@ -1375,8 +1375,8 @@
     "name": "Antelope Enterprise Holdings Ltd"
   },
   "AEHR": {
-    "fetched_at": 1796080568.1199374,
-    "market_cap": 1429852725.530888,
+    "fetched_at": 1796175166.0493371,
+    "market_cap": 1771574408.3667746,
     "name": "Aehr Test Systems"
   },
   "AEI": {
@@ -5674,6 +5674,11 @@
     "market_cap": 1610120871.937824,
     "name": "Butterfly Network, Inc."
   },
+  "BFSAF": {
+    "fetched_at": 1796175167.041359,
+    "market_cap": 1481999828.0,
+    "name": "Befesa SA"
+  },
   "BJRI": {
     "fetched_at": 1796084264.8996723,
     "market_cap": 1416701845.2143872,
@@ -5683,5 +5688,10 @@
     "fetched_at": 1796171556.9637244,
     "market_cap": 771671923.2482191,
     "name": "BlackSky Technology Inc."
+  },
+  "BLCAF": {
+    "fetched_at": 1796175167.9938579,
+    "market_cap": 455612297.0,
+    "name": "Black Cat Syndicate Ltd"
   }
 }
