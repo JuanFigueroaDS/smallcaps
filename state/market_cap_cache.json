@@ -1025,8 +1025,8 @@
     "name": "Addtech AB"
   },
   "ADEA": {
-    "fetched_at": 1796080568.1199374,
-    "market_cap": 1654409739.987892,
+    "fetched_at": 1796171556.1285653,
+    "market_cap": 1810027962.3396225,
     "name": "Adeia Inc."
   },
   "ADEC": {
@@ -5678,5 +5678,10 @@
     "fetched_at": 1796084264.8996723,
     "market_cap": 1416701845.2143872,
     "name": "BJ's Restaurants Inc"
+  },
+  "BKSY": {
+    "fetched_at": 1796171556.9637244,
+    "market_cap": 771671923.2482191,
+    "name": "BlackSky Technology Inc."
   }
 }
