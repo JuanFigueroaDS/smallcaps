@@ -1215,8 +1215,8 @@
     "name": "Great Tahou Holdings Ltd"
   },
   "ADTN": {
-    "fetched_at": 1796080568.1199374,
-    "market_cap": 371620956.57142854,
+    "fetched_at": 1796257976.8927944,
+    "market_cap": 418888554.5465586,
     "name": "ADTRAN Holdings Inc"
   },
   "ADTR": {
@@ -1690,8 +1690,8 @@
     "name": "Air France KLM SA"
   },
   "AFRI": {
-    "fetched_at": 1796080568.1199374,
-    "market_cap": 351068846.0902022,
+    "fetched_at": 1796257977.7765846,
+    "market_cap": 353765226.60988593,
     "name": "Forafric Global PLC"
   },
   "AFRM": {
@@ -5648,6 +5648,11 @@
     "fetched_at": 1796047388.2423067,
     "market_cap": 478737501.0,
     "name": "Concrete Pumping Holdings Inc"
+  },
+  "BBW": {
+    "fetched_at": 1796257978.6024113,
+    "market_cap": 331143721.09172255,
+    "name": "Build-A-Bear Workshop, Inc."
   },
   "BEKSF": {
     "fetched_at": 1796170672.2401464,
