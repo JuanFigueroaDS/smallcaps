@@ -5655,8 +5655,8 @@
     "name": "NV Bekaert SA"
   },
   "BENZF": {
-    "fetched_at": 1796090579.2592332,
-    "market_cap": 1419930243.0,
+    "fetched_at": 1796257369.2064805,
+    "market_cap": 1438913250.0,
     "name": "Benz Mining Corp"
   },
   "BFLY": {
@@ -5668,6 +5668,11 @@
     "fetched_at": 1796175167.041359,
     "market_cap": 1481999828.0,
     "name": "Befesa SA"
+  },
+  "BGS": {
+    "fetched_at": 1796257370.05496,
+    "market_cap": 329431529.7974683,
+    "name": "B&G Foods Inc"
   },
   "BJRI": {
     "fetched_at": 1796084264.8996723,
