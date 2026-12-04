@@ -104,14 +104,19 @@
     "market_cap": 1728782533.0,
     "name": "Archer Ltd"
   },
+  "ARTNB": {
+    "fetched_at": 1796347362.1078157,
+    "market_cap": 331536351.700565,
+    "name": "Artesian Resources Corp"
+  },
   "ARVN": {
     "fetched_at": 1796306671.780007,
     "market_cap": 495721511.43466306,
     "name": "Arvinas, Inc."
   },
   "ASUR": {
-    "fetched_at": 1796258842.6750474,
-    "market_cap": 349063974.93029493,
+    "fetched_at": 1796347363.1405363,
+    "market_cap": 357511508.3102852,
     "name": "Asure Software Inc"
   },
   "ATEX": {
