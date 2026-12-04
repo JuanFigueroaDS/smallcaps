@@ -79,6 +79,21 @@
     "market_cap": 566104379.6110346,
     "name": "American Integrity Insurance Group Inc"
   },
+  "ALEC": {
+    "fetched_at": 1796389401.522638,
+    "market_cap": 488316817.4744027,
+    "name": "Alector, Inc."
+  },
+  "ALNT": {
+    "fetched_at": 1796389402.3681736,
+    "market_cap": 1415640149.346326,
+    "name": "Allient Inc"
+  },
+  "ALVO": {
+    "fetched_at": 1796389403.2106695,
+    "market_cap": 1260563005.5736845,
+    "name": "Alvotech SA"
+  },
   "AMBQ": {
     "fetched_at": 1796216599.5310984,
     "market_cap": 1145266451.777524,
