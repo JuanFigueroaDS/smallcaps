@@ -109,11 +109,6 @@
     "market_cap": 751265894.1877077,
     "name": "Ardmore Shipping Corp"
   },
-  "ASST": {
-    "fetched_at": 1796084263.8866951,
-    "market_cap": 1893687369.2674792,
-    "name": "Strive Inc"
-  },
   "ASUR": {
     "fetched_at": 1796258842.6750474,
     "market_cap": 349063974.93029493,
@@ -183,11 +178,6 @@
     "fetched_at": 1796257370.05496,
     "market_cap": 329431529.7974683,
     "name": "B&G Foods Inc"
-  },
-  "BJRI": {
-    "fetched_at": 1796084264.8996723,
-    "market_cap": 1416701845.2143872,
-    "name": "BJ's Restaurants Inc"
   },
   "BKSY": {
     "fetched_at": 1796171556.9637244,
