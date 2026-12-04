@@ -114,6 +114,11 @@
     "market_cap": 1728782533.0,
     "name": "Archer Ltd"
   },
+  "ARTNA": {
+    "fetched_at": 1796350945.484958,
+    "market_cap": 331536351.700565,
+    "name": "Artesian Resources Corp"
+  },
   "ARTNB": {
     "fetched_at": 1796347362.1078157,
     "market_cap": 331536351.700565,
@@ -198,6 +203,11 @@
     "fetched_at": 1796175167.9938579,
     "market_cap": 455612297.0,
     "name": "Black Cat Syndicate Ltd"
+  },
+  "BLZE": {
+    "fetched_at": 1796350946.4650826,
+    "market_cap": 628840038.3586447,
+    "name": "Backblaze Inc"
   },
   "BNED": {
     "fetched_at": 1796258254.3763967,
