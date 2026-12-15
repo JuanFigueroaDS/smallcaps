@@ -75,7 +75,7 @@
     "name": "Arhaus, Inc."
   },
   "ARHVF": {
-    "fetched_at": 1797045023.5626,
+    "fetched_at": 1797301940.4095235,
     "market_cap": 1740732536.0,
     "name": "Archer Ltd"
   },
@@ -83,6 +83,11 @@
     "fetched_at": 1797157638.8816187,
     "market_cap": 381396416.3125,
     "name": "Arko Corp."
+  },
+  "ARVN": {
+    "fetched_at": 1797301943.3407977,
+    "market_cap": 461014470.4,
+    "name": "Arvinas, Inc."
   },
   "ASBRF": {
     "fetched_at": 1797045023.5626,
