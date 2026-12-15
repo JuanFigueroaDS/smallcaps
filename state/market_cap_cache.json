@@ -1,4 +1,9 @@
 {
+  "ABSI": {
+    "fetched_at": 1797300448.732393,
+    "market_cap": 1775827001.141243,
+    "name": "Absci Corp"
+  },
   "ACB": {
     "fetched_at": 1797297132.8518453,
     "market_cap": 357653358.0,
@@ -3775,8 +3780,8 @@
     "name": "Beijing Jingneng Clean Energy Co Ltd"
   },
   "BJRI": {
-    "fetched_at": 1797045023.5626,
-    "market_cap": 1356039200.2616582,
+    "fetched_at": 1797300449.324606,
+    "market_cap": 1411445840.7116258,
     "name": "BJ's Restaurants Inc"
   },
   "BJSAF": {
