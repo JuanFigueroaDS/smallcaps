@@ -520,8 +520,8 @@
     "name": "Acadian Timber Corp"
   },
   "ACB": {
-    "fetched_at": 1797517066.1329436,
-    "market_cap": 356995892.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 367515130.0,
     "name": "Aurora Cannabis Inc"
   },
   "ACBD": {
@@ -1020,8 +1020,8 @@
     "name": "Addtech AB"
   },
   "ADEA": {
-    "fetched_at": 1797471728.6366985,
-    "market_cap": 1826583045.3564787,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1908255047.6277945,
     "name": "Adeia Inc."
   },
   "ADEC": {
@@ -1830,13 +1830,13 @@
     "name": "American Graphite Technologies Inc"
   },
   "AGIO": {
-    "fetched_at": 1797503555.2709653,
-    "market_cap": 1759001886.2642264,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1731489481.1934714,
     "name": "Agios Pharmaceuticals, Inc."
   },
   "AGL": {
-    "fetched_at": 1797471165.6739867,
-    "market_cap": 1734163564.6313837,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1776824778.2822278,
     "name": "agilon health, inc."
   },
   "AGLDF": {
@@ -2769,6 +2769,11 @@
     "market_cap": 3475382.0,
     "name": "Askari Metals Ltd"
   },
+  "AKOBF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 380999883.0,
+    "name": "Akobo Minerals AB (publ)"
+  },
   "AKOM": {
     "fetched_at": 1797524741.3133655,
     "market_cap": 196539.0,
@@ -3420,8 +3425,8 @@
     "name": "Big Ridge Gold Corp"
   },
   "ALVO": {
-    "fetched_at": 1797501781.8146334,
-    "market_cap": 1007021980.476923,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1103438992.3297873,
     "name": "Alvotech SA"
   },
   "ALVOF": {
@@ -3790,8 +3795,8 @@
     "name": "American Green Group Inc"
   },
   "AMNF": {
-    "fetched_at": 1797501782.7826412,
-    "market_cap": 345853980.56568366,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 342785204.8083408,
     "name": "Armanino Foods Of Distinction Inc"
   },
   "AMNNF": {
@@ -3860,8 +3865,8 @@
     "name": "Amplitude, Inc."
   },
   "AMPX": {
-    "fetched_at": 1797501783.7771327,
-    "market_cap": 1070498406.5895953,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1121823689.8561645,
     "name": "Amprius Technologies Inc"
   },
   "AMPY": {
@@ -3885,8 +3890,8 @@
     "name": "American Racing Capital Inc"
   },
   "AMRC": {
-    "fetched_at": 1797483754.3593035,
-    "market_cap": 1042576278.1393398,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1121181055.0050943,
     "name": "Ameresco Inc"
   },
   "AMRQF": {
@@ -3915,8 +3920,8 @@
     "name": "American Shared Hospital Services"
   },
   "AMSC": {
-    "fetched_at": 1797520070.4505208,
-    "market_cap": 1202170030.340589,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1285997239.3413944,
     "name": "American Superconductor Corp"
   },
   "AMSF": {
@@ -4075,8 +4080,8 @@
     "name": "Andover Bancorp Inc"
   },
   "ANDE": {
-    "fetched_at": 1797483755.2410562,
-    "market_cap": 1361986211.4980316,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1446815791.3737025,
     "name": "Andersons Inc"
   },
   "ANDFF": {
@@ -4123,6 +4128,11 @@
     "fetched_at": 1797524741.3133655,
     "market_cap": 27613846097.0,
     "name": "Antofagasta PLC"
+  },
+  "ANFIF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 222.109,
+    "name": "Amira Nature Foods Ltd"
   },
   "ANGCF": {
     "fetched_at": 1797524741.3133655,
@@ -5205,8 +5215,8 @@
     "name": "AAK AB (publ)"
   },
   "ARHVF": {
-    "fetched_at": 1797507152.6174967,
-    "market_cap": 1615256366.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1647123483.0,
     "name": "Archer Ltd"
   },
   "ARHWS": {
@@ -5640,98 +5650,98 @@
     "name": "American Savings Bank NA"
   },
   "ASBP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12878101.587767584,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12442621.37137004,
     "name": "Aspire-lakewood Holdings, Inc."
   },
   "ASBRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2773728878906.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2728868680481.0,
     "name": "Asahi Group Holdings Ltd"
   },
   "ASC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 677732554.0000001,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 734108140.1315178,
     "name": "Ardmore Shipping Corp"
   },
   "ASCBF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 64069999.99999999,
     "name": "A SPAC II Acquisition Corp"
   },
   "ASCC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7223964.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6674942.7360000005,
     "name": "Aristocrat Group Corp"
   },
   "ASCCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2792132526428.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2631889569763.0,
     "name": "Asics Corp"
   },
   "ASCK": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 8334.390000000001,
     "name": "Auscrete Corp"
   },
   "ASCLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4298192743.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4503118475.0,
     "name": "Ascletis Pharma Inc"
   },
   "ASCN": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 14468479.999999998,
     "name": "Absecon Bancorp"
   },
   "ASCOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 607108229.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 610354768.0,
     "name": "Ascopiave SpA"
   },
   "ASDZF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2380000.0,
     "name": "Arctic Star Exploration Corp"
   },
   "ASEJF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1560001878.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1578573311.0,
     "name": "APT Satellite Holdings Ltd"
   },
   "ASEKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1658691050659.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1612596292847.0,
     "name": "Aisin Corp"
   },
   "ASFH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 26213068.799999997,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 26213068.8,
     "name": "AsiaFIN Holdings Corp"
   },
   "ASFJ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "VirtualFund.com Inc"
   },
   "ASFT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1120000.0,
     "name": "AppSoft Technologies Inc"
   },
   "ASFX": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5250.54,
     "name": "American Scientific Resources Inc"
   },
   "ASGLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1035017133606.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1033955359772.0,
     "name": "AGC Inc"
   },
   "ASGOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 154914203.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 145801598.0,
     "name": "Asante Gold Corp"
   },
   "ASGTF": {
@@ -5740,67 +5750,67 @@
     "name": "Altus Group Ltd"
   },
   "ASGXF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 68.0,
     "name": "Asia Global Crossing Ltd"
   },
   "ASH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3289926987.33758,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3280284507.2796073,
     "name": "Ashland Inc."
   },
   "ASHI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 283.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 283.23359999999997,
     "name": "Asberry 22 Holdings Inc"
   },
   "ASHPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5700235916.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5777190619.0,
     "name": "Ashtrom Group Ltd"
   },
   "ASHXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 36795643.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 33450584.999999996,
     "name": "Progressive Planet Solutions Inc"
   },
   "ASIC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1202483544.9208972,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1212049826.5524418,
     "name": "Ategrity Specialty Insurance Company Holdings"
   },
   "ASII": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 384497.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 768993.0,
     "name": "Accredited Solutions Inc"
   },
   "ASIX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 346790524.3909305,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 348411040.76484954,
     "name": "AdvanSix Inc."
   },
   "ASKH": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7989.009999999999,
     "name": "Astika Holdings Inc"
   },
   "ASKLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 111944986816.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 105396922684.0,
     "name": "Askul Corp"
   },
   "ASKPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 58946681585.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 57722506708.0,
     "name": "ASKA Pharmaceutical Holdings Co Ltd"
   },
   "ASLE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 244378930.89310688,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 245333541.32517835,
     "name": "AerSale Corp"
   },
   "ASLRF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 6497323.0,
     "name": "Alien Metals Ltd"
   },
@@ -5810,153 +5820,153 @@
     "name": "Avino Silver & Gold Mines Ltd"
   },
   "ASMB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 481420004.0979317,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 487563177.21690375,
     "name": "Assembly Biosciences Inc"
   },
   "ASMLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 463958842682.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 468313479797.0,
     "name": "ASML Holding NV"
   },
   "ASMOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 37915626640.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 37073057854.0,
     "name": "Asmodee Group AB"
   },
   "ASMTF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 20170000.0,
     "name": "Venari Minerals NL"
   },
   "ASMVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 35460967434.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 35251263318.0,
     "name": "ASMPT Ltd"
   },
   "ASMXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 30111144868.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 29498023185.0,
     "name": "ASM International NV"
   },
   "ASNCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 50578790.0,
     "name": "A-Sonic Aerospace Ltd"
   },
   "ASND": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17384041175.143887,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17626744567.90349,
     "name": "Ascendis Pharma A/S"
   },
   "ASNFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2495670642.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2415771546.0,
     "name": "AsiaInfo Technologies Ltd"
   },
   "ASNS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 905914.0117647058,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 978040.4539249147,
     "name": "Actelis Networks Inc"
   },
   "ASNXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11744208109.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11763732977.0,
     "name": "Asante Inc"
   },
   "ASO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3458580922.6383047,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3629749540.0449433,
     "name": "Academy Sports and Outdoors, Inc."
   },
   "ASOMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 515753587.00000006,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 499523609.0,
     "name": "ASOS PLC"
   },
   "ASOZF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 20741775757.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 19845373474.0,
     "name": "Asseco Poland SA"
   },
   "ASPD": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1675000.0,
     "name": "Aspen Digital Inc"
   },
   "ASPHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11621180764.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11412862740.0,
     "name": "Ascentage Pharma Group International"
   },
   "ASPI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 430103073.6992481,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 414519627.5355805,
     "name": "ASP Isotopes Inc."
   },
   "ASPLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 59876148972.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 59571435745.0,
     "name": "Asia Pile Holdings Corp"
   },
   "ASPN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 351633303.3793912,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 373246710.6353211,
     "name": "Aspen Aerogels, Inc."
   },
   "ASPR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 85097.99999999999,
     "name": "Adsouth Partners Inc"
   },
   "ASPS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 62193898.168224305,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 63908803.44859813,
     "name": "Altisource Portfolio Solutions S.A."
   },
   "ASPT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 172.517,
     "name": "Aladdin Separation Technologies Inc"
   },
   "ASPU": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6506505.997319999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6809767.363636362,
     "name": "Aspen Group Inc"
   },
   "ASPW": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 20.98,
     "name": "Arista Power Inc"
   },
   "ASRE": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 15022.08,
     "name": "Astra Energy Inc"
   },
   "ASRFF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 11290000.0,
     "name": "Americas Uranium Corp"
   },
   "ASRHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 115880847626.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 115738662537.0,
     "name": "Astroscale Holdings Inc"
   },
   "ASRMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 130118160000.0,
     "name": "Grupo Aeroportuario del Sureste SAB de CV"
   },
   "ASRRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 15688076430.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15540038387.0,
     "name": "ASR Nederland NV"
   },
   "ASRV": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 78490411.99999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 79339879.64818762,
     "name": "Ameriserv Financial Inc"
   },
   "ASST": {
@@ -5965,158 +5975,158 @@
     "name": "Strive Inc"
   },
   "ASTC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5956974.999999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6552672.386206898,
     "name": "Astrotech Corp"
   },
   "ASTE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 783242412.5390093,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 829329076.368116,
     "name": "Astec Industries, Inc."
   },
   "ASTH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1422470449.8316498,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1499951324.1038063,
     "name": "Astrana Health, Inc."
   },
   "ASTI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6488660.347007587,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7386864.468263655,
     "name": "Ascent Solar Technologies Inc"
   },
   "ASTL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 460155698.3444273,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 545213159.3234422,
     "name": "Algoma Steel Group Inc"
   },
   "ASTO": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4904048.000000001,
     "name": "Astro Communications Inc"
   },
   "ASTS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8964720214.540335,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10127247100.411816,
     "name": "AST SpaceMobile, Inc."
   },
   "ASTTF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 55793925.0,
     "name": "Australis Oil & Gas Ltd"
   },
   "ASTVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17397235203.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17377053102.0,
     "name": "Austevoll Seafood ASA"
   },
   "ASUR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 330057040.5223744,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 334280809.0267775,
     "name": "Asure Software Inc"
   },
   "ASXFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 13627229604.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13589770015.0,
     "name": "ASX Ltd"
   },
   "ASXSF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 13757088.0,
     "name": "Elysee Development Corp"
   },
   "ASYS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 221827653.93622053,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 283543708.98834664,
     "name": "Amtech Systems Inc"
   },
   "ASYTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 583905070.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 578007072.0,
     "name": "Assystem SA"
   },
   "ATALF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 86316817.0,
     "name": "American Tungsten & Antimony Ltd"
   },
   "ATAR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 103.262215,
     "name": "Monstero Holdings Corp"
   },
   "ATAZF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 19702638634.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 20326703080.0,
     "name": "Atea ASA"
   },
   "ATBBF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 12756653465.0,
     "name": "Absolute Clean Energy PCL"
   },
   "ATBHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10833217.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9629526.0,
     "name": "Aston Bay Holdings Ltd"
   },
   "ATBSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 120487058014.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 118538690323.0,
     "name": "Autobacs Seven Co Ltd"
   },
   "ATCD": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 8857500.0,
     "name": "Altair Corp"
   },
   "ATCH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8772225.474999998,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8873989.840734696,
     "name": "Atlasclear Holdings Inc"
   },
   "ATCMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 35841559.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 34845958.0,
     "name": "Atico Mining Corp"
   },
   "ATCN": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 25221646.0,
     "name": "Atec Inc"
   },
   "ATCV": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7.106999999999999,
     "name": "ATC Venture Group Inc"
   },
   "ATCX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5940894.663333334,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6150836.435300902,
     "name": "Atlas Critical Minerals Corp"
   },
   "ATDRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4310038848.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4257256578.0000005,
     "name": "Autotrader Group PLC"
   },
   "ATDS": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 253327.00000000003,
     "name": "Data443 Risk Mitigation Inc"
   },
   "ATEC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1165100135.2124138,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1223277581.594086,
     "name": "Alphatec Holdings, Inc."
   },
   "ATEN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2925780009.6187673,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3123968052.12138,
     "name": "A10 Networks, Inc."
   },
   "ATEPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 29182622.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 27885618.0,
     "name": "Astra Exploration Inc"
   },
   "ATER": {
@@ -6125,263 +6135,263 @@
     "name": "Aterian Inc"
   },
   "ATEX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2033664374.7524219,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2148547336.808232,
     "name": "Anterix Inc."
   },
   "ATGFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 18115333489.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17906285795.0,
     "name": "AltaGas Ltd"
   },
   "ATGGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 38697682.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 42567451.0,
     "name": "Actinogen Medical Ltd"
   },
   "ATGL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 111944999.02857143,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 113994578.10249999,
     "name": "Alpha Technology Group Ltd"
   },
   "ATGN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11296068.63312162,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11288769.999999998,
     "name": "Altigen Communications Inc"
   },
   "ATGRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 88947591.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 84573115.0,
     "name": "Articore Group Ltd"
   },
   "ATHC": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1482.19,
     "name": "Accelerated Technologies Holding Corp"
   },
   "ATHGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 534732400.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 529404490.0,
     "name": "Auction Technology Group PLC"
   },
   "ATHHF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 377153.0,
     "name": "Aether Catalyst Solutions Inc"
   },
   "ATHI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2420000.0,
     "name": "American Transportation Holdings Inc"
   },
   "ATHNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3761098076.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3716550576.0,
     "name": "Athens International Airport SA"
   },
   "ATHR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 13584245.814159296,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15612197.419354837,
     "name": "Aether Holdings Inc"
   },
   "ATHXQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 62.0,
     "name": "Athersys Inc"
   },
   "ATI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 27535337372.856384,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 28468439368.52623,
     "name": "ATI Inc."
   },
   "ATIG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 14905.56,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 14906.000000000002,
     "name": "Atlantis Gaming Corp"
   },
   "ATIW": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 680.0,
     "name": "ATI Networks Inc"
   },
   "ATIXF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2430000.0,
     "name": "AnalytixInsight Inc"
   },
   "ATLC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1115322742.0372722,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1144176532.922636,
     "name": "Atlanticus Holdings Corp"
   },
   "ATLFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 881877050449.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 859703895797.0,
     "name": "Atlas Copco AB"
   },
   "ATLO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 245522135.2995456,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 247382150.17464888,
     "name": "Ames National Corp"
   },
   "ATLPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 881877050449.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 859703895797.0,
     "name": "Atlas Copco AB"
   },
   "ATLQ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 287183023.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 286898398.2865642,
     "name": "JAB Acquisition Corp I"
   },
   "ATLX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 34303895.2881356,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 34921986.64814815,
     "name": "Atlas Lithium Corporation"
   },
   "ATMEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9834627.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9115021.0,
     "name": "Atome PLC"
   },
   "ATMH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2583803.3902953584,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2583802.9715489987,
     "name": "All Things Mobile Analytic Inc"
   },
   "ATMMD": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1136113.0,
     "name": "Atomic Minerals Corp"
   },
   "ATMO": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 320000.0,
     "name": "Americatowne Holdings Inc"
   },
   "ATMQF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 15724033806.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15629990541.0,
     "name": "Ateam Holdings Co Ltd"
   },
   "ATMTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 97481804.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 98365991.0,
     "name": "Andrada Mining Ltd"
   },
   "ATMU": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4137370719.084079,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4185281329.042221,
     "name": "Atmus Filtration Technologies Inc."
   },
   "ATMYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17666985.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16448573.0,
     "name": "Antimony Resources Corp"
   },
   "ATNE": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 20000.0,
     "name": "Alternative Energy Technology Inc"
   },
   "ATNI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 435760997.502803,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 450856284.09925294,
     "name": "ATN International Inc"
   },
   "ATNM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 24838732.989323847,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 26178138.13452028,
     "name": "Actinium Pharmaceuticals Inc"
   },
   "ATNNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 674732676.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 665442045.0,
     "name": "Autoneum Holding AG"
   },
   "ATNPQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 11164.0,
     "name": "Atlantis Technology Group"
   },
   "ATO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 27701789732.140923,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 27696682973.16693,
     "name": "Atmos Energy Corporation"
   },
   "ATOGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3322978692.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3240847649.0,
     "name": "AUTO1 Group SE"
   },
   "ATOM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 76994300.12972972,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 84029311.06435643,
     "name": "Atomera Inc"
   },
   "ATONF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1929438534.0,
     "name": "Anton Oilfield Services Group"
   },
   "ATOR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 21070000.0,
     "name": "Astor Explorations Corp"
   },
   "ATOS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17064598.25,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15368118.599369086,
     "name": "Atossa Therapeutics Inc"
   },
   "ATOXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4196426.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3596936.0,
     "name": "Quantum Critical Metals Corp"
   },
   "ATPC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1550970.0862068965,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1280800.9580838324,
     "name": "Agape ATP Corp"
   },
   "ATPL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 614.1,
     "name": "Atlantis Plastics Inc"
   },
   "ATPMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 228427064.0,
     "name": "Antipa Minerals Ltd"
   },
   "ATR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8579064594.6693535,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8428832520.319311,
     "name": "AptarGroup, Inc."
   },
   "ATRA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 86296070.18421054,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 93529860.09710981,
     "name": "Atara Biotherapeutics, Inc."
   },
   "ATRC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3118480466.906733,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3151070708.767468,
     "name": "AtriCure, Inc."
   },
   "ATRNF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 214973206.0,
     "name": "Astron Ltd"
   },
   "ATRO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3050425818.9277763,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3198982673.365371,
     "name": "Astronics Corporation"
   },
   "ATROB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3050425818.9277763,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3198982673.365371,
     "name": "Astronics Corporation"
   },
   "ATRX": {
@@ -6390,22 +6400,22 @@
     "name": "Adhera Therapeutics Inc"
   },
   "ATS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2369320577.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2402880397.0,
     "name": "ATS Corp"
   },
   "ATSKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 28707225952.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 28811237640.0,
     "name": "Allied Telesis Holdings KK"
   },
   "ATTBF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 478.00000000000006,
     "name": "Abattis Bioceuticals Corp"
   },
   "ATTGF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1431206112.0,
     "name": "Auto Italia Holdings Ltd"
   },
@@ -6415,28 +6425,28 @@
     "name": "Ashtead Technology Holdings PLC"
   },
   "ATTMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3347714.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3719682.0,
     "name": "Altitude Minerals Ltd"
   },
   "ATTO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 738257429.0877957,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 850710265.3323565,
     "name": "Attovia Therapeutics Inc"
   },
   "ATTOF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1545.17,
     "name": "Atento SA"
   },
   "ATTT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17800471.381818183,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 19034167.749016743,
     "name": "Atlas Trinity Tech Limited"
   },
   "ATUSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2875433080.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2848406177.0,
     "name": "Altius Minerals Corp (AB)"
   },
   "ATUUF": {
@@ -6445,303 +6455,303 @@
     "name": "Tenaz Energy Corp"
   },
   "ATUXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 77429538.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 78351323.0,
     "name": "Atturra Ltd"
   },
   "ATVHF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 10440000.0,
     "name": "Altrova Health Inc"
   },
   "ATVK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 101450.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 101450.03,
     "name": "Ameritek Ventures Inc"
   },
   "ATVVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 91610374.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 83976178.0,
     "name": "Australian Vanadium Ltd"
   },
   "ATWT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1416299.2777777778,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1416298.9,
     "name": "ATWEC Technologies Inc"
   },
   "ATXG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4908893.387755102,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5538238.256410256,
     "name": "Addentax Group Corp"
   },
   "ATXI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 971603.5849264706,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 971505.0,
     "name": "Avenue Therapeutics Inc"
   },
   "ATXMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1330000.0,
     "name": "Advantex Marketing International Inc"
   },
   "ATXRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 560923617.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 545865280.0,
     "name": "Atex Resources Inc"
   },
   "ATYG": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 14981.699999999999,
     "name": "Atlas Technology Group Inc (Pre-Reincorporation)"
   },
   "ATYR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9177228.661417324,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9024274.614035089,
     "name": "aTyr Pharma Inc"
   },
   "ATZAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17656140716.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17048167703.0,
     "name": "Aritzia Inc"
   },
   "AU": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 37840208844.46617,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 38350269059.46615,
     "name": "Anglogold Ashanti PLC"
   },
   "AUB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4380658420.855813,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4485626145.5692215,
     "name": "Atlantic Union Bankshares Corporation"
   },
   "AUBBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4311137100.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4279783157.0,
     "name": "AUB Group Ltd"
   },
   "AUBN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 90222061.8357036,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 90465626.30158119,
     "name": "Auburn National Bancorporation Inc"
   },
   "AUC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 74351356.51585624,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 81875004.92753625,
     "name": "ATIF Holdings Ltd"
   },
   "AUCCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2380000.0,
     "name": "Ibero Mining Corp"
   },
   "AUCM": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 179.5,
     "name": "Auctioncities.Com Inc"
   },
   "AUCPF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1979999948.0,
     "name": "Union Auction PCL"
   },
   "AUCTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 112505110130.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 111066425858.0,
     "name": "Aucnet Inc"
   },
   "AUCUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 16547512.999999998,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 14001742.0,
     "name": "Inflection Resources Ltd"
   },
   "AUDC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 201983483.47525895,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 222251728.12826088,
     "name": "AudioCodes Ltd"
   },
   "AUDGF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 186050613.0,
     "name": "Audinate Group Ltd"
   },
   "AUDRF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2905122.0,
     "name": "Audeara Ltd"
   },
   "AUDYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1680346915.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1707019063.0,
     "name": "Ausnutria Dairy Corp Ltd"
   },
   "AUEEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 74273239.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 80377894.0,
     "name": "Aura Energy Ltd"
   },
   "AUERF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 215790320.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 213190439.0,
     "name": "Aurum Resources Ltd"
   },
   "AUGCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 15805573.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16976355.0,
     "name": "Au Gold Corp"
   },
   "AUGO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5440502348.749206,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5595633552.543599,
     "name": "Aura Minerals Inc"
   },
   "AUHEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 28418731663.369633,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 28329075366.456036,
     "name": "Anhui Expressway Co Ltd"
   },
   "AUHIF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1292446.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1409941.0,
     "name": "Advanced Gold Exploration Inc"
   },
   "AUHYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 32550998688.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 33776501312.0,
     "name": "Anadolu Hayat Emeklilik AS"
   },
   "AUIAF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 29757444.0,
     "name": "Aurania Resources Ltd"
   },
   "AUID": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6253407.539981185,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6542669.456622517,
     "name": "Authid Inc"
   },
   "AUKUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1581807360.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1651054788.0,
     "name": "ams-OSRAM AG"
   },
   "AULSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 261416831.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 256291016.0,
     "name": "Austar Lifesciences Ltd"
   },
   "AUMBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 105585922.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 96637971.0,
     "name": "1911 Gold Corp"
   },
   "AUMC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 37799997.94285714,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 37799997.96226416,
     "name": "Auryn Mining Corp"
   },
   "AUMMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 40762604.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 39306797.0,
     "name": "Australian Industrial Minerals Ltd"
   },
   "AUMN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5924130.577356255,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6247531.999999999,
     "name": "Golden Minerals Co"
   },
   "AUMTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 808627539.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 843037241.0,
     "name": "Aurelia Metals Ltd"
   },
   "AUNA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 253124337.37815127,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 261265769.95965415,
     "name": "Auna SA"
   },
   "AUNXF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2479855.0,
     "name": "AXP Energy Ltd"
   },
   "AUPH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1996579956.269787,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2004619886.5551841,
     "name": "Aurinia Pharmaceuticals Inc."
   },
   "AUQFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6357403.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6811504.0,
     "name": "AuQ Gold Mining Inc"
   },
   "AUQSF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 43862075.0,
     "name": "Ausquest Ltd"
   },
   "AUR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6707886670.167146,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6808909210.101588,
     "name": "Aurora Innovation, Inc."
   },
   "AURA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 736846072.7304347,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 736846037.6973293,
     "name": "Aura Biosciences, Inc."
   },
   "AURE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 36981493.00952381,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 33440342.350230422,
     "name": "Aurelion Inc"
   },
   "AURFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 150882700.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 140008266.0,
     "name": "Tincorp Metals Inc"
   },
   "AURI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9159.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 915876.0,
     "name": "Auri Inc"
   },
   "AURMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12866259.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10293008.0,
     "name": "Auris Minerals Ltd"
   },
   "AURQF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1080000.0,
     "name": "Aurelius Minerals Inc"
   },
   "AURT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7392.400000000001,
     "name": "Attune Rtd"
   },
   "AURWF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1000965.0000000001,
     "name": "Aurwest Resources Corp"
   },
   "AURX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 54901721.9192825,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 53444153.27860335,
     "name": "Nuo Therapeutics Inc"
   },
   "AUSAF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7530000.0,
     "name": "Australis Capital Inc"
   },
   "AUSBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8692016.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9235267.0,
     "name": "ABx Group Ltd"
   },
   "AUSDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1833054919.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1856376319.0,
     "name": "Perenti Ltd"
   },
   "AUSGF": {
@@ -6750,262 +6760,262 @@
     "name": "Ausgold Ltd"
   },
   "AUSI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 27817895.000000004,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13021143.000000002,
     "name": "Aura Systems Inc"
   },
   "AUST": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5868820.514163295,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5737367.0,
     "name": "Austin Gold Corp"
   },
   "AUSTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 149546613.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 137084397.0,
     "name": "Austin Engineering Ltd"
   },
   "AUTLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1841659155.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1850087793.0,
     "name": "Austal Ltd"
   },
   "AUTR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 159956964.0,
     "name": "Autris"
   },
   "AUTSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 54251256755.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 59710504150.0,
     "name": "AutoStore Holdings Ltd"
   },
   "AUUAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 73353850.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 72422368.0,
     "name": "ALUULA Composites Inc"
   },
   "AUUD": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 962018.2677165353,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 541135.3846153847,
     "name": "Auddia Inc."
   },
   "AUUMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 165352364.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 163629948.0,
     "name": "Aumann AG"
   },
   "AUVGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 26027574.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 26686499.0,
     "name": "Australian Vintage Ltd"
   },
   "AUVI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 467.0,
     "name": "Applied UV Inc"
   },
   "AUXIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 11750000.0,
     "name": "Auxico Resources Canada Inc"
   },
   "AUXX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 468873075.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 494410823.0,
     "name": "Gold X2 Mining Inc"
   },
   "AUXXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 31595000.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 30355981.0,
     "name": "A2 Gold Corp"
   },
   "AVA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3023609070.104167,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3012720918.4956746,
     "name": "Avista Corporation"
   },
   "AVAH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2727935874.3560123,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2926688502.5641026,
     "name": "Aveanna Healthcare Holdings Inc"
   },
   "AVAI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6582082.5864779875,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6425661.0622499995,
     "name": "Avai Bio Inc"
   },
   "AVAT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 22984249.63369467,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 39189156.46924342,
     "name": "Avalanche Treasury Corp"
   },
   "AVAV": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6480779810.027339,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6805504725.457314,
     "name": "AeroVironment, Inc."
   },
   "AVBC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 379490900.1845149,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 385715263.1707692,
     "name": "Avidia Bancorp Inc"
   },
   "AVBH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 337688179.3146898,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 347927810.1937985,
     "name": "Avidbank Holdings Inc"
   },
   "AVBP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 542057827.8781362,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 605160011.8465908,
     "name": "ArriVent BioPharma, Inc."
   },
   "AVCNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11705962.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10328790.0,
     "name": "Avicanna Inc"
   },
   "AVCRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3791090.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4422938.0,
     "name": "Avricore Health Inc"
   },
   "AVCTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 243880121.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 245340492.0,
     "name": "Avacta Group PLC"
   },
   "AVCVF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 279179.0,
     "name": "Monitor Ventures Inc"
   },
   "AVD": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 19363176.66705882,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 24085757.503390085,
     "name": "American Vanguard Corporation"
   },
   "AVDWF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5609691.0,
     "name": "Advent-AWI Holdings Inc"
   },
   "AVEFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 34773531.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 27046082.0,
     "name": "Avecho Biotechnology Ltd"
   },
   "AVEW": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1250.01,
     "name": "AVEW Holdings Inc"
   },
   "AVEX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2133521913.4237387,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2217189283.66542,
     "name": "AEVEX Corp"
   },
   "AVEXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 66266663646.99999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 66038315392.00001,
     "name": "Avex Inc"
   },
   "AVGDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1764527.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1802474.0,
     "name": "Avidian Gold Corp"
   },
   "AVGO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1670531754059.0178,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1857180668195.3215,
     "name": "Broadcom Inc"
   },
   "AVGPF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 277282981.0,
     "name": "Avingtrans PLC"
   },
   "AVHNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8222937931.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8058872933.0,
     "name": "Ackermans & Van Haaren NV"
   },
   "AVIJF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 22323992197.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 21845621384.0,
     "name": "AviChina Industry & Technology Co Ltd"
   },
   "AVIR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 327640928.4914005,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 323625711.7468354,
     "name": "Atea Pharmaceuticals, Inc."
   },
   "AVISF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 35801998901.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 35910000000.0,
     "name": "Agesa Hayat ve Emeklilik AS"
   },
   "AVIX": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3542.0,
     "name": "Avix Technologies Inc"
   },
   "AVIZF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 996360255127.0,
     "name": "Advanced Info Service PCL"
   },
   "AVLN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1505271631.6545868,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1618356295.7477279,
     "name": "Avalyn Pharma Inc"
   },
   "AVLNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17438758.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17059655.0,
     "name": "Avalon Advanced Materials Inc"
   },
   "AVLP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 552.9,
     "name": "Avalanche International Corp"
   },
   "AVLS": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 120.387,
     "name": "Advanced Lighting Solutions Inc"
   },
   "AVMPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 921107547760.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 930969512939.0,
     "name": "Asia Vital Components Co Ltd"
   },
   "AVNBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 709901394.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 720297451.0,
     "name": "Avon Technologies PLC"
   },
   "AVNE": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 58.687999999999995,
     "name": "Aventura Equities Inc"
   },
   "AVNI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 402706.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 402707.2,
     "name": "Arvana Inc"
   },
   "AVNT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3797360056.8101354,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3820296570.8751526,
     "name": "Avient Corp"
   },
   "AVNW": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 221213592.65209788,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 235418784.69849244,
     "name": "Aviat Networks Inc"
   },
   "AVNY": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 99.086,
     "name": "Manaris (2010) Corp"
   },
@@ -7015,432 +7025,432 @@
     "name": "Mission Produce Inc"
   },
   "AVOZ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 70000.0,
     "name": "Altavoz Entertainment Inc"
   },
   "AVPMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1294121.0,
     "name": "Avrupa Minerals Ltd"
   },
   "AVPT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3737264164.5692306,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3878015535.193774,
     "name": "AvePoint, Inc."
   },
   "AVR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 596659775.5592654,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 642481710.5536,
     "name": "Anteris Technologies Global Corp"
   },
   "AVRI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 30000.0,
     "name": "Innovation Nation Inc"
   },
   "AVRKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12226162.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12517261.0,
     "name": "Ava Risk Group Ltd"
   },
   "AVRTF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 460000.0,
     "name": "Avarone Metals Inc"
   },
   "AVRW": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 18039.34,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 18039.0,
     "name": "Avenir Wellness Solutions Inc"
   },
   "AVSR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4085.7000000000003,
     "name": "Avistar Communications Corp"
   },
   "AVT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5911867064.124967,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6457907096.516694,
     "name": "Avnet, Inc."
   },
   "AVTBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7721431.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8030288.000000001,
     "name": "Avant Brands Inc"
   },
   "AVTC": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 593440000.0,
     "name": "Westaim Corp"
   },
   "AVTEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 31603232483.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 31495963427.0,
     "name": "Advtech Ltd"
   },
   "AVTGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 75272898.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 71851400.0,
     "name": "Avanti Gold Corp"
   },
   "AVTI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 138.189,
     "name": "Avitar Inc"
   },
   "AVTR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8822556477.56064,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9229125905.362274,
     "name": "Avantor, Inc."
   },
   "AVTX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 430203740.8211921,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 477040411.9186046,
     "name": "Avalo Therapeutics, Inc."
   },
   "AVTXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 107318534.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 106962386.0,
     "name": "Avantium NV"
   },
   "AVVH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1449663.6655948553,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1449664.0000000002,
     "name": "Avvaa World Health Care Products Inc"
   },
   "AVVOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2024533276.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2040682652.0,
     "name": "Avio SpA"
   },
   "AVVZF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 60212737550.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 58314280275.0,
     "name": "Avanza Bank Holding AB"
   },
   "AVX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 25693479.88888889,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 31476882.734693874,
     "name": "AVAX One Technology Ltd"
   },
   "AVXL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 54348161.15341393,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 53634393.01412164,
     "name": "Anavex Life Sciences Corp"
   },
   "AVY": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 13049886314.855032,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13027232693.964544,
     "name": "Avery Dennison Corp"
   },
   "AWAEF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 592403138.0,
     "name": "SIIC Environment Holdings Ltd"
   },
   "AWAW": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 24550000.0,
     "name": "White Fox Ventures Inc"
   },
   "AWBKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 308702233810.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 304329117813.0,
     "name": "Awa Bank Ltd"
   },
   "AWCA": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 12240646.999999998,
     "name": "Awaysis Capital Inc"
   },
   "AWEVF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1477550000.0,
     "name": "Alphawave IP Group PLC"
   },
   "AWFDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 880815088.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 860241989.0,
     "name": "A&W Food Services of Canada Inc"
   },
   "AWHL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 9790000.0,
     "name": "Aspira Women's Health Inc."
   },
   "AWI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7180788657.340947,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7396651212.57827,
     "name": "Armstrong World Industries, Inc."
   },
   "AWIN": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 92.489,
     "name": "AERWINS Technologies Inc"
   },
   "AWK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 30905026642.230072,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 30578493931.588158,
     "name": "American Water Works Company, Inc."
   },
   "AWLIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7360000.0,
     "name": "Ameriwest Critical Metals Inc"
   },
   "AWLNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 807942336.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 796994567.0,
     "name": "Awilco LNG ASA"
   },
   "AWLRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 104723223.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 101854088.0,
     "name": "Awale Resources Ltd"
   },
   "AWMLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 25821517.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 24591921.0,
     "name": "American West Metals Ltd"
   },
   "AWON": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1871934.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1520946.2666666666,
     "name": "A1 Group Inc"
   },
   "AWR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3634208035.9883904,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3548585513.6808224,
     "name": "American States Water Company"
   },
   "AWRE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 20340714.981311247,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 20143868.908890113,
     "name": "Aware Inc"
   },
   "AWRS": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1633.0,
     "name": "All World Resources Corp"
   },
   "AWRY": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2300000.0,
     "name": "Allegheny and Western Railway Co"
   },
   "AWSL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 110825.99999999999,
     "name": "Atlantic Power and Infrastructure Corp"
   },
   "AWTRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 647060184906.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 675330902527.0,
     "name": "Air Water Inc"
   },
   "AWWI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 126.18799999999997,
     "name": "Everhome Realty Inc"
   },
   "AWX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10781926.535971224,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11035390.181159422,
     "name": "Avalon Holdings Corp"
   },
   "AX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4263718915.7593513,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4471885021.199056,
     "name": "Axos Financial, Inc."
   },
   "AXAC": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 91620000.0,
     "name": "AXIOS Sustainable Growth Acquisition Corp"
   },
   "AXAHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 96016408139.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 95146915234.0,
     "name": "AXA SA"
   },
   "AXCG": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3154.19,
     "name": "Eyes on The Go Inc"
   },
   "AXCP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "Allixon International Corp"
   },
   "AXFOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 61257906189.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 60566456286.0,
     "name": "Axfood AB"
   },
   "AXG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2240939.5236597573,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2267601.9375,
     "name": "Solowin Holdings Ltd"
   },
   "AXGC": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 392.0933,
     "name": "Axis Energy Corp"
   },
   "AXGN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3819779314.545527,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3891456410.778252,
     "name": "AxoGen, Inc."
   },
   "AXIIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 19097676.0,
     "name": "Alexium International Group Ltd"
   },
   "AXIL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 25721507.190476187,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 27222497.678571433,
     "name": "AXIL Brands Inc"
   },
   "AXIM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 987324.3333333331,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1072438.8157894737,
     "name": "Axim Biotechnologies Inc"
   },
   "AXIN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 285209335.6688996,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 285209338.3357246,
     "name": "Axiom Intelligence Acquisition Corp 1"
   },
   "AXLRF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 10647791.0,
     "name": "Axel REE Ltd"
   },
   "AXLX": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1145.048,
     "name": "Axiologix Inc"
   },
   "AXMIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2250000.0,
     "name": "AXMIN Inc"
   },
   "AXMP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 40860.3,
     "name": "Aaron Sparks Industries Inc"
   },
   "AXNX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6421254.492966102,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8009881.95,
     "name": "Axonex AI Group Limited"
   },
   "AXOCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 141354165.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 146654941.0,
     "name": "Axo Metals Corp"
   },
   "AXON": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 31916735565.802956,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 33762815264.954414,
     "name": "Axon Enterprise, Inc."
   },
   "AXP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 194185144767.75702,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 199904967887.43875,
     "name": "American Express Company"
   },
   "AXPWQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 95.9545,
     "name": "Axion Power International Inc"
   },
   "AXR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 100310733.71076924,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 99352350.9138859,
     "name": "AMREP Corp"
   },
   "AXREF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 200754940.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 196243598.0,
     "name": "Amarc Resources Ltd"
   },
   "AXRX": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 30000.0,
     "name": "Amexdrug Corp"
   },
   "AXS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6997318509.284765,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7066186644.15895,
     "name": "AXIS Capital Holdings Limited"
   },
   "AXSM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7907355249.147294,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7419753665.816383,
     "name": "Axsome Therapeutics, Inc."
   },
   "AXTA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7872578783.8722725,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7891842392.397066,
     "name": "Axalta Coating Systems Ltd."
   },
   "AXTG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 42012.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 84024.0,
     "name": "Axis Technologies Group Inc"
   },
   "AXTI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2082084071.9481645,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2534253737.261486,
     "name": "AXT, Inc."
   },
   "AXVEF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1873654.0,
     "name": "CDN Maverick Capital Corp"
   },
   "AXVLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 83580000.0,
     "name": "Axon Vision Ltd"
   },
   "AXXA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1206592.4999999998,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1206592.0000000002,
     "name": "Exxe Group Inc"
   },
   "AXXTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 14525369787.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 14893101431.0,
     "name": "Axiata Group Bhd"
   },
   "AYA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4582528585.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4576760639.0,
     "name": "Aya Gold & Silver Inc"
   },
   "AYAAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 189234390518.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 190949504234.0,
     "name": "Ayala Land Inc"
   },
   "AYAUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 301616973.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 313217635.0,
     "name": "Artrya Ltd"
   },
   "AYI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8902231562.801294,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9195809668.816341,
     "name": "Acuity Inc."
   },
   "AYRWF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 18040000.0,
     "name": "Ayr Wellness Inc"
   },
@@ -7450,458 +7460,458 @@
     "name": "Aytu Biopharma Inc"
   },
   "AYURF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1950000.0,
     "name": "Ayurcann Holdings Corp"
   },
   "AYYLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 310829188293.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 304625012878.0,
     "name": "Ayala Corp"
   },
   "AZ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 226887180.2572227,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 265151894.95130438,
     "name": "A2Z Cust2Mate Solutions Corp."
   },
   "AZASF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 74052633.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 88860837.0,
     "name": "Arizona Gold & Silver Inc"
   },
   "AZDDQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 19.6939,
     "name": "Azure Dynamics Corp"
   },
   "AZEMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 14755296.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15103994.0,
     "name": "Arizona Eagle Mining Corp"
   },
   "AZFL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 17617.0,
     "name": "Amazonas Florestal Ltd"
   },
   "AZI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10131655.200400801,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5407530.235546039,
     "name": "Autozi Internet Technology (Global) Ltd"
   },
   "AZIHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5051579813.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4869950142.0,
     "name": "Azimut Holding SpA"
   },
   "AZIL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 180000.0,
     "name": "Aziel Corp"
   },
   "AZIO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5040461.9831815,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5815199.027624308,
     "name": "Azio AI Holdings Inc"
   },
   "AZLCZ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 363798275.1600001,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 366489929.0,
     "name": "Aztec Land And Cattle Company Ltd"
   },
   "AZLGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2803374702.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2805812475.0,
     "name": "Azelis Group NV"
   },
   "AZMCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 22729874.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 24796226.0,
     "name": "Arizona Metals Corp"
   },
   "AZMTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 35272759.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 34768863.0,
     "name": "Azimut Exploration Inc"
   },
   "AZN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 219828073034.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 211949372806.0,
     "name": "AstraZeneca PLC"
   },
   "AZNVF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5430000.0,
     "name": "AZN Capital Corp"
   },
   "AZO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 47071905045.06427,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 47211486320.36879,
     "name": "AutoZone, Inc."
   },
   "AZOOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 45905771470.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 45414143395.0,
     "name": "AZoom Co Ltd"
   },
   "AZR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 63716943.82957393,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 70288642.90677968,
     "name": "Adial Pharmaceuticals Inc"
   },
   "AZREF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 64166399.99999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 64166359.0,
     "name": "Azure Power Global Ltd"
   },
   "AZRGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 43169989280.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 42572306177.0,
     "name": "Azrieli Group Ltd"
   },
   "AZRH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2427583.98249453,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2948627.0,
     "name": "Azure Holding Group Corp"
   },
   "AZTA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1926374039.2714472,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2094978912.3480663,
     "name": "Azenta, Inc."
   },
   "AZTR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3779893.611290323,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3939283.115823818,
     "name": "Azitra Inc"
   },
   "AZURF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2480875.0,
     "name": "Azincourt Energy Corp"
   },
   "AZWSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 48652372753.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 47689267035.0,
     "name": "Aizawa Securities Group Co Ltd"
   },
   "AZZ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3605994053.5080457,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3755907277.1716843,
     "name": "AZZ Inc"
   },
   "AZZTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 61004227.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 58052406.0,
     "name": "Aztec Minerals Corp"
   },
   "B": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 79184119669.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 79786718238.0,
     "name": "Barrick Mining Corp"
   },
   "BA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 119002207726.4243,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 120610885991.75658,
     "name": "Boeing Co"
   },
   "BABAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 216535915509.32578,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 208624562564.81613,
     "name": "Alibaba Group Holding Limited"
   },
   "BABB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6029119.803095901,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6029846.0,
     "name": "BAB Inc"
   },
   "BABWF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 20118377673.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 19610250701.0,
     "name": "International Consolidated Airlines Group SA"
   },
   "BABYF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 300000.0,
     "name": "Else Nutrition Holdings Inc"
   },
   "BAC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 305058227630.8647,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 318168627596.04,
     "name": "Bank of America Corporation"
   },
   "BACC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 294161961.63653666,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 293882340.0,
     "name": "Blue Acquisition Corp."
   },
   "BACHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1989741039772.264,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1980111253037.3564,
     "name": "Bank of China Ltd"
   },
   "BACK": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1135.0,
     "name": "IMAC Holdings Inc"
   },
   "BADEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 385534365.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 387642488.0,
     "name": "Hercules Metals Corp"
   },
   "BADVF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5640000.0,
     "name": "Naughty Ventures Corp"
   },
   "BAER": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12223370.7,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11810019.646365425,
     "name": "Bridger Aerospace Group Holdings Inc"
   },
   "BAESF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 62155931687.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 59409029584.0,
     "name": "BAE Systems PLC"
   },
   "BAFBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4441698202.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4404606812.0,
     "name": "Balfour Beatty PLC"
   },
   "BAFN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 178172455.96243292,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 177850257.99272725,
     "name": "Bayfirst Financial Corp"
   },
   "BAGFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 645237631.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 641900172.0,
     "name": "A G Barr PLC"
   },
   "BAGGF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 15758259.0,
     "name": "Blende Silver Corp"
   },
   "BAH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12322814326.167044,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12106957095.685984,
     "name": "Booz Allen Hamilton Holding Corporation"
   },
   "BAIDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 21813594422.99674,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 20744201907.1818,
     "name": "Baidu, Inc."
   },
   "BAIGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1617885100.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1548048398.0,
     "name": "Bairong Inc"
   },
   "BAINF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 31725228546.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 32314916809.0,
     "name": "Base Inc"
   },
   "BAJFF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "Camrova Resources Inc"
   },
   "BAKPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 13821219.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12957392.0,
     "name": "Condor Energy Ltd"
   },
   "BAKR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 8570000.0,
     "name": "Baker Global Asset Management Inc"
   },
   "BALDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 70376599574.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 68401199748.0,
     "name": "Fastighets AB Balder"
   },
   "BALL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 16265617447.395102,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16132869185.609758,
     "name": "Ball Corp"
   },
   "BALY": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 295339879.3157076,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 329669989.6744604,
     "name": "Bally's Corporation"
   },
   "BAM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 78551689293.1141,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 79750103356.83524,
     "name": "BROOKFIELD ASSET MANAGEMENT LTD"
   },
   "BAMIF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 548221223.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 564678130.0,
     "name": "Blue Ant Media Corporation"
   },
   "BAMNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7308760.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6644327.0,
     "name": "Battery Age Minerals Ltd"
   },
   "BAMXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 34047389543.999996,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 33874091425.0,
     "name": "Bayerische Motoren Werke AG"
   },
   "BANC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2204108612.52371,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2281751498.6440682,
     "name": "Banc of California, Inc."
   },
   "BAND": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1195271721.0240796,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1341968504.3660946,
     "name": "Bandwidth Inc."
   },
   "BANF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3437791568.7712293,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3374577154.445126,
     "name": "BancFirst Corp"
   },
   "BANI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 40800.57,
     "name": "Banneker Inc"
   },
   "BANL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12929577.733333334,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13664213.894533142,
     "name": "CBL International Ltd"
   },
   "BANR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2251026209.691526,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2250297335.6554093,
     "name": "Banner Corp"
   },
   "BANT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 54.0,
     "name": "Bantec Inc"
   },
   "BAOB": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 61934031.53541076,
     "name": "Baraboo Bancorporation Inc"
   },
   "BAOS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5018820.711793439,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4771884.054431262,
     "name": "Baosheng Media Group Holdings Ltd"
   },
   "BAP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 27313781944.244247,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 27488504713.36641,
     "name": "Credicorp Ltd"
   },
   "BAPCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 561748784.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 534838687.00000006,
     "name": "Bapcor Ltd"
   },
   "BARK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 85282443.52736843,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 84005996.57728708,
     "name": "Bark Inc"
   },
   "BARUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12337751.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11515235.0,
     "name": "Baru Gold Corp"
   },
   "BASA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3220362.5358620696,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2775943.8928571427,
     "name": "Basanite Inc"
   },
   "BATL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 28146579.15312233,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 29753256.084656086,
     "name": "Battalion Oil Corp"
   },
   "BATMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 862300499.0,
     "name": "British American Tobacco (Malaysia) Bhd"
   },
   "BATRA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3732567621.508411,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3688051844.3461604,
     "name": "Atlanta Braves Holdings, Inc."
   },
   "BATRB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3732567621.508411,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3688051844.3461604,
     "name": "Atlanta Braves Holdings, Inc."
   },
   "BATRK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3732567621.508411,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3688051844.3461604,
     "name": "Atlanta Braves Holdings, Inc."
   },
   "BATXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4955501.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5087432.0,
     "name": "Battery X Metals Inc"
   },
   "BAUFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17070663.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16122292.000000002,
     "name": "Blue Star Gold Corp"
   },
   "BAX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 13254461304.957548,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13192379359.898079,
     "name": "Baxter International Inc."
   },
   "BAYP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 309.93199999999996,
     "name": "Bayport International Holdings Inc"
   },
   "BAYZF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 54956801253.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 54092270768.0,
     "name": "Bayer AG"
   },
   "BB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9034426168.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9727123815.0,
     "name": "BlackBerry Ltd"
   },
   "BBAI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 746156005.1572328,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 770225532.1854305,
     "name": "BigBear.ai Holdings, Inc."
   },
   "BBAJF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 65833050000.0,
     "name": "Banco del Bajio SA Institucion de Banca Multiple"
   },
   "BBAL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "New York Health Care Inc"
   },
   "BBBK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 51472101.80614059,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 50794072.9743268,
     "name": "Baker Boyer Bancorp"
   },
   "BBBMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10801731.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10030178.0,
     "name": "Lux Metals Corp"
   },
   "BBBT": {
@@ -7910,112 +7920,112 @@
     "name": "Black Bird Biotech Inc"
   },
   "BBBXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 32737091.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 30866401.0,
     "name": "Brixton Metals Corp"
   },
   "BBCI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 120788864.27765729,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 114637578.74698792,
     "name": "Bradbury Capital Inc."
   },
   "BBCMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3870000.0,
     "name": "LIR Life Sciences Corp"
   },
   "BBCP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 463871421.5439618,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 468154888.76391137,
     "name": "Concrete Pumping Holdings Inc"
   },
   "BBDA": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 287.179,
     "name": "Bebida Beverage Co"
   },
   "BBDC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 839749271.3325062,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 836607997.9999999,
     "name": "Barings BDC Inc"
   },
   "BBGCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2489724.0,
     "name": "Big Bear Gold Corp"
   },
   "BBGI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7862036.907928389,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11782791.612903226,
     "name": "Beasley Broadcast Group Inc"
   },
   "BBIG": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 35103.0,
     "name": "Vinco Ventures Inc"
   },
   "BBIO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17740507148.657326,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17943099540.718437,
     "name": "BridgeBio Pharma, Inc."
   },
   "BBIXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 168211469.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 177556553.0,
     "name": "Bonus Biogroup Ltd"
   },
   "BBLC": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1372876.9999999998,
     "name": "Blockchain Loyalty Corp"
   },
   "BBLG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 887932.9429657795,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 886238.7034883721,
     "name": "Bone Biologics Corp"
   },
   "BBLNF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2561.4100000000003,
     "name": "Babylon Holdings Ltd"
   },
   "BBLR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 102257.5,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 81805.6,
     "name": "Bubblr Inc"
   },
   "BBNA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 114075433.4751773,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 114401368.08819348,
     "name": "Bonvenu Bancorp Inc"
   },
   "BBNX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1314595655.702206,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1341779135.2296548,
     "name": "Beta Bionics, Inc."
   },
   "BBOE": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7049457.346153846,
     "name": "Black Box Entertainment Ltd"
   },
   "BBOP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "Bebop Channel Corp"
   },
   "BBOT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 128402022.1935484,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 130809566.7169811,
     "name": "BridgeBio Oncology Therapeutics Inc"
   },
   "BBRDF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 18010184.0,
     "name": "Blackbird PLC"
   },
   "BBRRF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5797055.0,
     "name": "Blueberries Medical Corp"
   },
@@ -8025,698 +8035,698 @@
     "name": "Brewbilt Manufacturing Inc"
   },
   "BBRYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3946768320.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3640969937.0,
     "name": "Burberry Group PLC"
   },
   "BBSI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 653985911.1868993,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 677950203.7758436,
     "name": "Barrett Business Services Inc"
   },
   "BBT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2191711332.939919,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2227531775.307548,
     "name": "Beacon Financial Corporation"
   },
   "BBTT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 45189542.00000001,
     "name": "Btab Ecommerce Group Inc"
   },
   "BBUC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8047655809.757505,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8117741749.02188,
     "name": "Brookfield Business Holdings Corp"
   },
   "BBUZ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5145618.0,
     "name": "Bebuzee Inc"
   },
   "BBVXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 116031386353.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 111799069061.0,
     "name": "Banco Bilbao Vizcaya Argentaria SA"
   },
   "BBW": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 234492320.80040318,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 223109192.9865952,
     "name": "Build-A-Bear Workshop, Inc."
   },
   "BBWI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2957480203.5436583,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2842742005.3182125,
     "name": "Bath & Body Works, Inc."
   },
   "BBXIA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 48485539.83941606,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 50656534.160583936,
     "name": "BBX Capital Inc"
   },
   "BBXIB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 48485539.83941606,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 50656534.160583936,
     "name": "BBX Capital Inc"
   },
   "BBY": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 18985009511.351585,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 19498343346.722927,
     "name": "Best Buy Co., Inc."
   },
   "BC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4236572563.4741864,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4368243133.6710205,
     "name": "Brunswick Corp"
   },
   "BCAB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2215913.000000001,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2249235.0,
     "name": "Bioatla Inc"
   },
   "BCAL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 628635480.9062812,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 644239905.4358974,
     "name": "California Bancorp"
   },
   "BCAP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2842.3599999999997,
     "name": "Baron Capital Enterprise Inc"
   },
   "BCAUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7820167533.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7340867384.0,
     "name": "Brilliance China Automotive Holdings Ltd"
   },
   "BCAX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 660552555.6435137,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 677813219.3799362,
     "name": "Bicara Therapeutics Inc"
   },
   "BCBNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 50216892.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 53229905.52,
     "name": "Base Carbon Inc"
   },
   "BCBP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 246629608.42999998,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 254317555.93150687,
     "name": "BCB Bancorp Inc"
   },
   "BCC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1962528808.626123,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1919721369.0417864,
     "name": "Boise Cascade Co"
   },
   "BCCB": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 21190000.0,
     "name": "Beach Cities Commercial Bank"
   },
   "BCCEF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7136104.0,
     "name": "Bactech Environmental Corp"
   },
   "BCCI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 6544.0,
     "name": "Baristas Coffee Company Inc"
   },
   "BCCLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 45500203609.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 45536116194.0,
     "name": "Becle SAB de CV"
   },
   "BCCQ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 463680000.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 463220000.0,
     "name": "Bleichroeder Acquisition Corp III"
   },
   "BCDA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9387558.291839559,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9531377.986666668,
     "name": "BioCardia Inc"
   },
   "BCDRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 147788987339.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 143730898476.0,
     "name": "Banco Santander SA"
   },
   "BCDS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6144680.801742919,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5803119.562058822,
     "name": "Blaqclouds Inc"
   },
   "BCE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 28815047416.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 27770619497.0,
     "name": "BCE Inc"
   },
   "BCG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 29172824.686046507,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 30025830.936416183,
     "name": "Binah Capital Group Inc"
   },
   "BCHHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3204513603.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3170162003.0,
     "name": "Bucher Industries AG"
   },
   "BCHMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4691022309.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4792267568.0,
     "name": "BACHEM HOLDING AG"
   },
   "BCHT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 19919677.031282723,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 21077584.919350684,
     "name": "Birchtech Corp"
   },
   "BCIC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 60833926.25981309,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 63311888.220000006,
     "name": "Bcp Investment Corp"
   },
   "BCII": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 698247.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 665388.6390532544,
     "name": "Blockchain Industries Inc"
   },
   "BCINF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 98613035927.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 98907403198.0,
     "name": "Bando Chemical Industries Ltd"
   },
   "BCKIF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5899457396.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5802080064.0,
     "name": "Babcock International Group PLC"
   },
   "BCLI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9625079.8880597,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8555625.622303352,
     "name": "Brainstorm Cell Therapeutics Inc"
   },
   "BCLYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 52962886014.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 50623371833.0,
     "name": "Barclays PLC"
   },
   "BCML": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 288072696.23037034,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 292768341.2921687,
     "name": "BayCom Corp"
   },
   "BCMNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 85545651.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 83294453.0,
     "name": "Brazilian Critical Minerals Ltd"
   },
   "BCMRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 132362025.99999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 37774551.0,
     "name": "BCM Resources Corp"
   },
   "BCNAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 453738867.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 439848905.0,
     "name": "Barco NV"
   },
   "BCND": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 217.583,
     "name": "Beacon Redevelopment Industrial Corp"
   },
   "BCNWF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4390228.0,
     "name": "Bitcoin Well Inc"
   },
   "BCO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5075938702.07094,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5093655107.807779,
     "name": "The Brink's Company"
   },
   "BCOMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3104320000.0,
     "name": "B Communications Ltd"
   },
   "BCPC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5199723483.819076,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5125682375.170479,
     "name": "Balchem Corporation"
   },
   "BCRD": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 72870820.0,
     "name": "BlueOne Technologies Inc"
   },
   "BCRX": {
-    "fetched_at": 1797501785.3859048,
-    "market_cap": 1842262668.0220692,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1916879411.459497,
     "name": "BioCryst Pharmaceuticals, Inc."
   },
   "BCSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 635711350.4055393,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 642846883.0484848,
     "name": "Bain Capital Specialty Finance Inc"
   },
   "BCSO": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 88205000.0,
     "name": "Bancorp of Southern Indiana"
   },
   "BCSS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 602688000.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 601520027.0,
     "name": "Bain Capital GSS Investment Corp"
   },
   "BCTCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6735808513.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6767389526.0,
     "name": "OSL Group Ltd"
   },
   "BCTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 136859435.89684018,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 137085056.6155928,
     "name": "Bancorp 34 Inc"
   },
   "BCTIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 13860000.0,
     "name": "Birchtree Investments Ltd"
   },
   "BCTX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 34086814.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 32173170.0,
     "name": "Briacell Therapeutics Corp"
   },
   "BCUCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5588240021.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4896000000.0,
     "name": "Brunello Cucinelli SpA"
   },
   "BCUFF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 19110276.0,
     "name": "Bell Copper Corp"
   },
   "BCVVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 56249538144.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 55798430380.0,
     "name": "BOC Aviation Ltd"
   },
   "BDAI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11599499.779411765,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11689418.412698412,
     "name": "Biddance AI Systems, Inc"
   },
   "BDC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3774325406.9843216,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3999541624.776658,
     "name": "Belden Inc."
   },
   "BDCC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 42.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 42.4974,
     "name": "Blackwell 3D Construction Corp"
   },
   "BDCI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 353370000.0,
     "name": "BTC Development Corp."
   },
   "BDCM": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3190940.0,
     "name": "Broadcast Marketing Group Inc"
   },
   "BDCO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 105199869.29073031,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 105945969.65459377,
     "name": "Blue Dolphin Energy Co"
   },
   "BDCTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 117221983.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 113685116.0,
     "name": "BuildDirect.com Technologies Inc"
   },
   "BDGIF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2541296867.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2625109103.0,
     "name": "Badger Infrastructure Solutions Ltd"
   },
   "BDGR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3495278.0,
     "name": "SEDT Card Inc"
   },
   "BDGSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5441596611.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5218615311.0,
     "name": "Lion Finance Group PLC"
   },
   "BDIMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1473076881.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1495824435.0,
     "name": "Black Diamond Group Ltd"
   },
   "BDL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 67301607.90744571,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 65126992.76515798,
     "name": "Flanigan's Enterprises Inc"
   },
   "BDLNF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 775355.0,
     "name": "Badlands Resources Inc"
   },
   "BDLSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 16893054.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16189177.0,
     "name": "INOVIQ Ltd"
   },
   "BDMD": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6296190.892307692,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5408846.684362934,
     "name": "Baird Medical Investment Holdings Ltd"
   },
   "BDMMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 24170000.0,
     "name": "Burgundy Diamond Mines Ltd"
   },
   "BDMXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 18790152100.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 18412306961.0,
     "name": "Budimex SA"
   },
   "BDOUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 636096931371.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 640366054688.0,
     "name": "BDO Unibank Inc"
   },
   "BDPT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 156574.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 134206.2857142857,
     "name": "BioAdaptives Inc"
   },
   "BDRAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 33963480247.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 34129429408.999996,
     "name": "Bombardier Inc"
   },
   "BDRBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 33963480247.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 34129429408.999996,
     "name": "Bombardier Inc"
   },
   "BDRFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17048747191.999998,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16598210799.0,
     "name": "Beiersdorf AG"
   },
   "BDRGF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 548915.0,
     "name": "Jaeger Resources Corp"
   },
   "BDRJF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3098854585.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3115605107.0,
     "name": "Broedrene A & O Johansen A/S"
   },
   "BDRSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 88022048.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 90937887.0,
     "name": "Borders and Southern Petroleum PLC"
   },
   "BDSX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 92145526.79651164,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 105562617.85921787,
     "name": "Biodesix Inc"
   },
   "BDTX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 64364442.896551736,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 66088492.63392857,
     "name": "Black Diamond Therapeutics Inc"
   },
   "BDVB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 530283.2142857142,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 502372.99999999994,
     "name": "Bagger Dave's Burger Tavern Inc"
   },
   "BDVSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 84564074817.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 83755140297.0,
     "name": "Bidvest Group Ltd"
   },
   "BDWBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 83718677795.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 80158986182.0,
     "name": "Budweiser Brewing Company APAC Ltd"
   },
   "BDX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 55294137406.39102,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 56199618619.557304,
     "name": "Becton Dickinson and Co"
   },
   "BDYS": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "Bodyscan Corp"
   },
   "BE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 52674191798.21658,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 62741304874.41871,
     "name": "Bloom Energy Corporation"
   },
   "BEAG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 171150482.24907064,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 171628108.24372092,
     "name": "Bold Eagle Acquisition Corp"
   },
   "BEAM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2903052901.5865383,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2962045353.6828814,
     "name": "Beam Therapeutics Inc."
   },
   "BEAT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 16511976.662381852,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15195071.05882353,
     "name": "HeartBeam, Inc."
   },
   "BEBE": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 202599994.03825405,
     "name": "bebe stores inc"
   },
   "BEEI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 84.827,
     "name": "Bald Eagle Energy Inc"
   },
   "BEEM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11090529.161038363,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13022568.193324938,
     "name": "Beam Global"
   },
   "BEEP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 70829501.00882354,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 75166000.00000001,
     "name": "Mobile Infrastructure Corp"
   },
   "BEGCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2091832692.9999998,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1984794356.0,
     "name": "Bega Cheese Ltd"
   },
   "BEGI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 297871.0,
     "name": "Blackstar Enterprise Group Inc"
   },
   "BEHL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8225.093,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8225.0,
     "name": "Biocentric Energy Holdings Inc"
   },
   "BEIGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 334215009177.9968,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 333839208951.48206,
     "name": "BeOne Medicines AG"
   },
   "BEIJF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4106862141.91684,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4045565720.416002,
     "name": "Beijing North Star Co Ltd"
   },
   "BEJEF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 87297873616.0,
     "name": "Beijer Ref AB (publ)"
   },
   "BEKSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2100571966.9999998,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2053925686.0,
     "name": "NV Bekaert SA"
   },
   "BELDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10366415.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9214590.0,
     "name": "Batero Gold Corp"
   },
   "BELFA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2803258457.66414,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2989134123.4986787,
     "name": "Bel Fuse Inc."
   },
   "BELFB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2803258457.66414,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2989134123.4986787,
     "name": "Bel Fuse Inc."
   },
   "BELGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2259131842.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2311322957.0,
     "name": "Bellevue Gold Ltd"
   },
   "BELMF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7948995.0,
     "name": "Belmont Resources Inc"
   },
   "BELR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 87894.99999999999,
     "name": "Bellrose Capital Inc"
   },
   "BEN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 15288690209.733004,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15978750814.68207,
     "name": "Franklin Templeton, Inc."
   },
   "BENF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11026577.067307692,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12177176.151785713,
     "name": "Beneficient"
   },
   "BENGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 374601412500000.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 359884928437500.0,
     "name": "Barito Renewables Energy PT Tbk"
   },
   "BENZF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1431320047.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1478777609.0,
     "name": "Benz Mining Corp"
   },
   "BEOB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 163820976.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 159002712.0,
     "name": "BEO Bancorp"
   },
   "BEOLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 109666233.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 116164967.0,
     "name": "Beyond Oil Ltd."
   },
   "BEPC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5259661824.438731,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5253626637.792523,
     "name": "Brhc Holdings Ltd"
   },
   "BEPTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2130265793.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2084698653.9999998,
     "name": "Beach Energy Ltd"
   },
   "BERCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 113579.0,
     "name": "BE Resources Inc"
   },
   "BERI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 23081.0,
     "name": "Blue Earth Resources Inc"
   },
   "BERLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 6265337.0,
     "name": "Rockland Resources Ltd"
   },
   "BESS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 15165024.807692306,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15682855.466666667,
     "name": "Bimergen Energy Corp"
   },
   "BESVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11075411973.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10938180435.0,
     "name": "BE Semiconductor Industries NV"
   },
   "BETA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3571439114.307116,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3449258212.9570723,
     "name": "BETA Technologies, Inc."
   },
   "BETR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 198639215.10403,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 192163919.40670758,
     "name": "Better Home & Finance Holding Co"
   },
   "BETRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 151411767.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 148321725.0,
     "name": "BetterLife Pharma Inc"
   },
   "BETSF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2.0,
     "name": "Bit Brother Ltd"
   },
   "BETW": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3.0,
     "name": "Bettwork Industries Inc"
   },
   "BEUT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 28380.0,
     "name": "Science To Consumers Inc"
   },
   "BEVFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 618830282.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 630184956.0,
     "name": "Diversified Royalty Corp"
   },
   "BEVVF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1030000.0,
     "name": "Bee Vectoring Technologies International Inc"
   },
   "BEWFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 57589011.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 58565101.0,
     "name": "Bewhere Holdings Inc"
   },
   "BFAAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 25238987557.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 24667969765.0,
     "name": "Bufab AB (publ)"
   },
   "BFAM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2164565451.033143,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2224958660.398545,
     "name": "Bright Horizons Family Solutions Inc."
   },
   "BFC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1491679522.5230591,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1461935492.3811226,
     "name": "Bank First Corp"
   },
   "BFCH": {
@@ -8725,217 +8735,217 @@
     "name": "Bitfrontier Capital Holdings Inc"
   },
   "BFDE": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 38.0,
     "name": "Bedford Holdings Corp"
   },
   "BFFAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 44170926007.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 43666648776.0,
     "name": "BASF SE"
   },
   "BFFBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 186544485.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 164381717.0,
     "name": "BFF Bank SpA"
   },
   "BFH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3053602249.050481,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3192540378.9844885,
     "name": "Bread Financial Holdings, Inc."
   },
   "BFHJ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1035.1759,
     "name": "Beneficial Holdings Inc"
   },
   "BFLBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2013463943.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1983634876.0,
     "name": "Bilfinger Se"
   },
   "BFLY": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1521858447.338569,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1693034051.2998297,
     "name": "Butterfly Network, Inc."
   },
   "BFMHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4753631769.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4926810191.0,
     "name": "Beauty Farm Medical & Health Industry Inc"
   },
   "BFNH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 184619680.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 208981860.00000003,
     "name": "BioForce Nanosciences Holdings Inc"
   },
   "BFPTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11675438226.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11396388556.0,
     "name": "Phancy Group Co Ltd"
   },
   "BFRG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3797600.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3929199.9999999995,
     "name": "Bullfrog AI Holdings Inc"
   },
   "BFRI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8759111.502548419,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10108876.139225656,
     "name": "Biofrontera Inc"
   },
   "BFROF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 18508474.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17911427.0,
     "name": "Applied Graphite Technologies Corp"
   },
   "BFSAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1551999821.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1557999882.0,
     "name": "Befesa SA"
   },
   "BFST": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 883378765.515759,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 887892347.98252,
     "name": "Business First Bancshares Inc"
   },
   "BFYW": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 507.80499999999995,
     "name": "Better for You Wellness Inc"
   },
   "BG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 16578166225.907902,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16883673963.864042,
     "name": "Bunge Global SA"
   },
   "BGACF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1390000.0,
     "name": "BioNeutra Global Corp"
   },
   "BGAOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2144275060.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2118459883.9999998,
     "name": "Proximus NV"
   },
   "BGAUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 80287529.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 92133226.0,
     "name": "Blossom Gold Inc"
   },
   "BGAVF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 18075903.0,
     "name": "Bravada Gold Corp"
   },
   "BGC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4936318704.447199,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4950435871.532165,
     "name": "Bgc Group Inc"
   },
   "BGDE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11041096.220994476,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12613810.966666669,
     "name": "Big Digital Energy Inc"
   },
   "BGDFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 182248326.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 171367824.0,
     "name": "Barton Gold Holdings Ltd"
   },
   "BGEM": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 154.36058,
     "name": "Blue Gem Enterprise Inc"
   },
   "BGFGF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3467105.0,
     "name": "Beauce Gold Fields Inc"
   },
   "BGFR": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2950000.0,
     "name": "BestGofer Inc"
   },
   "BGICF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4340000.0,
     "name": "Birks Group Inc."
   },
   "BGIN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 507980369.51807237,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 675421564.5534593,
     "name": "BGIN Blockchain Ltd"
   },
   "BGKAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 38933999214.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 39448999214.0,
     "name": "Bangkok Airways PCL"
   },
   "BGL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 32415903.999999996,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 774430.4888372094,
     "name": "Blue Gold Ltd"
   },
   "BGLAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12028198515.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12341801514.0,
     "name": "Biogaia AB"
   },
   "BGLC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2027243.9147058825,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2024449.6130346232,
     "name": "BioNexus Gene Lab Corp"
   },
   "BGLEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6610104740.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6501047100.0,
     "name": "Beaglee Inc"
   },
   "BGM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 99221056.12005277,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 115446306.36216594,
     "name": "BGM Group Ltd"
   },
   "BGMD": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11.373999999999999,
     "name": "BG Medicine Inc"
   },
   "BGMO": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 198.0,
     "name": "Bergamo Acquisition Corp"
   },
   "BGMS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4867091.520571429,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4569727.6875,
     "name": "Bio Green Med Solution Inc"
   },
   "BGNMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6278299106.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6101686418.0,
     "name": "Banca Generali SpA"
   },
   "BGOPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 65496181.00000001,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 67422538.0,
     "name": "Bango PLC"
   },
   "BGOUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1679937572.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1633832982.0,
     "name": "Bang & Olufsen A/S"
   },
   "BGPBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6255474530.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6177887249.0,
     "name": "BTS Group AB"
   },
   "BGRP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2010075.0,
     "name": "BGI Inc"
   },
@@ -8945,642 +8955,642 @@
     "name": "B&G Foods Inc"
   },
   "BGSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 33070806.00955414,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 29880695.0,
     "name": "BGSF, Inc."
   },
   "BGSI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2964224097.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2872085114.0,
     "name": "Boyd Group Services Inc"
   },
   "BGTCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7527211182.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7495098385.0,
     "name": "Beijing Geekplus Technology Co Ltd"
   },
   "BGTTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6514465.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5428721.0,
     "name": "Goat Industries Ltd"
   },
   "BGUUF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3650895507.0,
     "name": "Benguet Corp"
   },
   "BGXCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 345797.0,
     "name": "BGX Black Gold Exploration Corp"
   },
   "BH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1333729944.2236397,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1386069972.502221,
     "name": "Biglari Holdings Inc"
   },
   "BHAGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1903789972.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1872959366.0,
     "name": "Bossard Holding AG"
   },
   "BHATF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 10000.0,
     "name": "Blue Hat Interactive Entertainment Technology"
   },
   "BHB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 577085761.2568494,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 580271275.9861431,
     "name": "Bar Harbor Bankshares"
   },
   "BHBCQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 18.787,
     "name": "Beverly Hills Bancorp Inc"
   },
   "BHC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4723246009.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4678334045.0,
     "name": "Bausch Health Companies Inc"
   },
   "BHCCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 135690000.0,
     "name": "Benchmark Holdings Ltd"
   },
   "BHDB": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "Bank of Labor Bancshares Inc"
   },
   "BHE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2014661475.166755,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2212443932.191471,
     "name": "Benchmark Electronics Inc"
   },
   "BHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1651751887.685317,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1614368936.6975,
     "name": "Brighthouse Financial, Inc."
   },
   "BHHOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 402267453.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 390774108.0,
     "name": "Boohoo Group PLC"
   },
   "BHLIF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5272939.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4845404.0,
     "name": "Bradda Head Lithium Ltd"
   },
   "BHLL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 122105057.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 83633598.0,
     "name": "Bunker Hill Mining Corp"
   },
   "BHMNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 135070745.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 141502692.0,
     "name": "Broken Hill Mines Ltd"
   },
   "BHNGF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5140000.0,
     "name": "Bhang Inc"
   },
   "BHODF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4504829.0,
     "name": "B HODL Plc"
   },
   "BHPLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 285742459941.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 281777351000.0,
     "name": "BHP Group Ltd"
   },
   "BHRB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1295222739.8207846,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1279067768.8003182,
     "name": "Burke & Herbert Financial Services Corp"
   },
   "BHSIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 12535647.0,
     "name": "Bayhorse Silver Inc"
   },
   "BHST": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 55490000.0,
     "name": "BioHarvest Sciences Inc"
   },
   "BHTLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4145400192.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4258799904.0000005,
     "name": "Bechtle AG"
   },
   "BHVN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2016634717.6593323,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2131439286.7342813,
     "name": "Biohaven Ltd."
   },
   "BIAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2875609.294117647,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2766409.559748428,
     "name": "bioAffinity Technologies Inc"
   },
   "BICB": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 96.7428,
     "name": "Wasatch Hldg Inc"
   },
   "BICEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2577836982.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2525392602.0,
     "name": "Societe BIC SA"
   },
   "BICMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 299312752792.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 297857700806.0,
     "name": "Bic Camera Inc"
   },
   "BICTF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1110000.0,
     "name": "Biocure Technology Inc"
   },
   "BICX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6465702.352182326,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7660785.393716849,
     "name": "BioCorRx Inc"
   },
   "BIDCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 755064.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1132596.0,
     "name": "BlockchainK2 Corp"
   },
   "BIEI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1182917.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1098423.0833333335,
     "name": "Premier Graphene Inc"
   },
   "BIEL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6176267.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4941013.0,
     "name": "BioElectronics Corp"
   },
   "BIFRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17136750.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16711369.999999998,
     "name": "Biofrontera AG"
   },
   "BIGG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2220.9999999999995,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2221.2000000000003,
     "name": "Big Tree Group Inc"
   },
   "BIGGQ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 30.000000000000004,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 30.0,
     "name": "Former BL Stores Inc"
   },
   "BIGLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 239232671.0,
     "name": "Big Technologies PLC"
   },
   "BIIB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 43518274108.64145,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 43831649766.93716,
     "name": "Biogen Inc."
   },
   "BIIO": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 7.7536,
     "name": "Bionovate Technologies Corp"
   },
   "BIJBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 365688633.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 362609138.0,
     "name": "Bijou Brigitte modische Accessoires AG"
   },
   "BILL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5310004432.7014265,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5321190779.019064,
     "name": "BILL Holdings, Inc."
   },
   "BIMI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1396.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 14.0,
     "name": "BIMI Holdings Inc"
   },
   "BIMLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4604712.0,
     "name": "Bindi Metals Ltd"
   },
   "BINI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 689964.5714285714,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 688240.0874999999,
     "name": "Bollinger Innovations Inc"
   },
   "BIO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9193257746.088028,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9513117221.85049,
     "name": "Bio-Rad Laboratories, Inc."
   },
   "BIOA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 295972781.0637636,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 298730296.3549921,
     "name": "BioAge Labs, Inc."
   },
   "BIOAF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 10000.0,
     "name": "Bioasis Technologies Inc"
   },
   "BIOCQ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 524.9999999999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 525.206,
     "name": "Biocept Inc"
   },
   "BIOE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 18833150.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17520210.400000002,
     "name": "Bio Essence Corp"
   },
   "BIOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 35523878.20419326,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 32377014.204,
     "name": "Blue Biofuels Inc"
   },
   "BIOIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 560000.0,
     "name": "Biome Grow Inc"
   },
   "BIONQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 447.99769999999995,
     "name": "BioNitrogen Holdings Corp"
   },
   "BIOQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 26815139.504132234,
     "name": "Bioqual Inc"
   },
   "BIORQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 452.0,
     "name": "Biora Therapeutics Inc"
   },
   "BIOT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5360000.0,
     "name": "Relativity Acquisition Corp"
   },
   "BIOVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 179103592896.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 177205577942.0,
     "name": "Swedish Orphan Biovitrum AB (publ)"
   },
   "BIOX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10146726.411062224,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9575574.150066843,
     "name": "Bioceres Crop Solutions Corp"
   },
   "BIOYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 196621039.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 198081643.0,
     "name": "BioSyent Inc"
   },
   "BIP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 21292669200.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 21498638700.0,
     "name": "Brookfield Infrastructure Partners L.P."
   },
   "BIQIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 10.033999999999999,
     "name": "BIQI International Holdings Corp"
   },
   "BIRD": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12105086.628571426,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11630472.400749842,
     "name": "Smartbird Inc"
   },
   "BIRDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4549270492.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4884287459.0,
     "name": "Bird Construction Inc"
   },
   "BIREF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1744819585.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1676017553.0,
     "name": "Birchcliff Energy Ltd"
   },
   "BIRK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3938259853.591664,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4304840214.611638,
     "name": "Birkenstock Holding PLC"
   },
   "BIRMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 82548916.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 77400705.0,
     "name": "Biorem Inc"
   },
   "BIRNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1396626270.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1381924955.0,
     "name": "BCI Minerals Ltd"
   },
   "BISA": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 70000.0,
     "name": "Baltic International USA Inc"
   },
   "BITCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 30351.300000000003,
     "name": "First Bitcoin Capital Corp"
   },
   "BITRF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 5570410.0,
     "name": "Biotron Ltd"
   },
   "BITTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12676356.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12042538.0,
     "name": "Bitterroot Resources Ltd"
   },
   "BIVI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7035418.947368421,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7185565.313935681,
     "name": "BioVie Inc"
   },
   "BIXI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 307505560.70333993,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 308258142.6849315,
     "name": "Bitcoin Infrastructure Acquisition Corp Ltd"
   },
   "BIXT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1546665.2006622518,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1605733.0024813898,
     "name": "Bioxytran Inc"
   },
   "BIYA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10582673.777777778,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9133855.615384614,
     "name": "Baiya International Group Inc"
   },
   "BJ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12160180219.493841,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11884874270.106596,
     "name": "BJ's Wholesale Club Holdings, Inc."
   },
   "BJAGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7207892148438.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6875220203125.0,
     "name": "Bank Jago Tbk PT"
   },
   "BJCHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6662705628.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6731393247.0,
     "name": "Beijing Capital International Airport Co Ltd"
   },
   "BJDX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1843064.4375,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1720194.0915032679,
     "name": "Bluejay Diagnostics Inc"
   },
   "BJGBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 750291734.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 727555660.0,
     "name": "Beijing Gas Blue Sky Holdings Ltd"
   },
   "BJINF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 40381903879.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 40256105469.0,
     "name": "Beijing Enterprises Holdings Ltd"
   },
   "BJJCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 13356103164.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13479770668.0,
     "name": "Beijing Jingneng Clean Energy Co Ltd"
   },
   "BJRI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1361733135.6114817,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1375749086.1471863,
     "name": "BJ's Restaurants Inc"
   },
   "BJSAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1784703554.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1770760570.0,
     "name": "Sports Toto Bhd"
   },
   "BJTRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4871922002.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4825881247.0,
     "name": "Beijing Tong Ren Tang Chinese Medicine Co Ltd"
   },
   "BJURF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 54105874.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 67344642.0,
     "name": "Bonjour Holdings Ltd"
   },
   "BJWTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 15672396579.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15271823345.0,
     "name": "Beijing Enterprises Water Group Ltd"
   },
   "BKALF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2898307900391.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2763850317383.0,
     "name": "Bank Aladin Syariah Tbk PT"
   },
   "BKBLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4430000.0,
     "name": "Magnetic North Acquisition Corp"
   },
   "BKBMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 51879103.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 52773569.0,
     "name": "Black Bear Minerals Ltd"
   },
   "BKCPF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 359800000.0,
     "name": "Blockchain Capital Tokenhub Pte Ltd"
   },
   "BKD": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2328545086.612586,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2321365653.7592397,
     "name": "Brookdale Senior Living Inc"
   },
   "BKE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1979619431.7444863,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2050706405.3851645,
     "name": "The Buckle, Inc."
   },
   "BKEAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 39765026856.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 39260665131.0,
     "name": "Bank of East Asia Ltd"
   },
   "BKEN": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 547.4399999999999,
     "name": "Bakken Energy Corp"
   },
   "BKFCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 686674117510.9235,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 684493791932.8069,
     "name": "Bank of Communications Co Ltd"
   },
   "BKFG": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 34996558.0,
     "name": "BKF Capital Group Inc"
   },
   "BKFKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 24048354296.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 23336864534.0,
     "name": "P/F Bakkafrost"
   },
   "BKFL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 53910000.0,
     "name": "BankFlorida Bancorp Inc"
   },
   "BKGFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2631003900.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2645400625.0,
     "name": "Berkeley Group Holdings PLC"
   },
   "BKGM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 180931507.38525066,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 177040507.3391043,
     "name": "BankGuam Holding Co"
   },
   "BKGUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3586610431.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3692098960.0,
     "name": "Bank of Gansu Co Ltd"
   },
   "BKHPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 98317400993.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 95245814234.0,
     "name": "Bank Hapoalim BM"
   },
   "BKIMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11662667438.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11267323142.0,
     "name": "Bankinter SA"
   },
   "BKIRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 23262868.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 21601234.0,
     "name": "Black Iron Inc"
   },
   "BKKT": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 74459077.06395349,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 88899626.60509554,
     "name": "Bakkt Inc"
   },
   "BKLBF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 92570819.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 93452446.0,
     "name": "BlinkLab Ltd"
   },
   "BKLIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1206065.0,
     "name": "BlockMint Technologies Inc"
   },
   "BKLPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10110374421875.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10007207335938.0,
     "name": "Bukalapak.com Tbk PT"
   },
   "BKLRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 343645718.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 357034527.0,
     "name": "Berkeley Energia Ltd"
   },
   "BKMM": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 124.97999999999999,
     "name": "Bekem Metals Inc"
   },
   "BKMP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 81857.70999999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 81858.0,
     "name": "Blackout Media Corp"
   },
   "BKNG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 108959663240.69173,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 110223956966.24219,
     "name": "Booking Holdings Inc."
   },
   "BKOR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 91279745.10618652,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 91279740.2910827,
     "name": "Oak Ridge Financial Services Inc"
   },
   "BKPKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 63176535838.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 58845780315.0,
     "name": "Bank Polska Kasa Opieki SA"
   },
   "BKQNF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4569847689.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4517843473.0,
     "name": "Bank of Queensland Ltd"
   },
   "BKR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 43318082749.56387,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 45423409563.7094,
     "name": "Baker Hughes Company"
   },
   "BKRHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 124541748413.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 120981493469.0,
     "name": "Bunka Shutter Co Ltd"
   },
   "BKRIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 17040840000.0,
     "name": "Bank of Ireland Group PLC"
   },
   "BKRKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 439059909576160.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 437540671134720.0,
     "name": "Bank Rakyat Indonesia (Persero) Tbk PT"
   },
   "BKRP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 200.0,
     "name": "Black Rock Petroleum Co"
   },
   "BKRRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 221504238.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 210047133.0,
     "name": "Blackrock Silver Corp"
   },
   "BKSC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 112650194.64319248,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 109713817.3677942,
     "name": "Bank of South Carolina"
   },
   "BKSFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 120430353.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 115269049.0,
     "name": "Beeks Financial Cloud Group PLC"
   },
   "BKSLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 59.641999999999996,
     "name": "Banks Island Gold Ltd"
   },
@@ -9590,103 +9600,103 @@
     "name": "BlackSky Technology Inc."
   },
   "BKTI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 215233507.34380516,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 216440564.2322786,
     "name": "BK Technologies Corp"
   },
   "BKTPF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 968189.0,
     "name": "Cruz Battery Metals Corp"
   },
   "BKTSF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1820000.0,
     "name": "Beckett's Inc"
   },
   "BKTXF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 21482338.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 18137872.0,
     "name": "Black Rock Mining Ltd"
   },
   "BKU": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2532655107.9109273,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2578413379.711075,
     "name": "BankUnited, Inc."
   },
   "BKUCF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 8684623.0,
     "name": "Blue Sky Uranium Corp"
   },
   "BKUH": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 150000.0,
     "name": "Bakhu Holdings Corp"
   },
   "BKUT": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 33750001.017317,
     "name": "Bank of Utica"
   },
   "BKUTK": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 33750001.017317,
     "name": "Bank of Utica"
   },
   "BKV": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1165230480.8766878,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1143632147.6364594,
     "name": "BKV Corporation"
   },
   "BKWAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6748122425.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6684809074.0,
     "name": "BKW AG"
   },
   "BKYI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4151704.615384616,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4273813.463414635,
     "name": "BIO-Key International Inc"
   },
   "BKZHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 75374836836.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 73065360794.0,
     "name": "Erste Bank Polska SA"
   },
   "BL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1357192848.9775577,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1425437985.3427503,
     "name": "BlackLine, Inc."
   },
   "BLAGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 72000875.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 72878934.0,
     "name": "Blue Lagoon Resources Inc"
   },
   "BLBD": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1194257333.4572186,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1152287581.5842602,
     "name": "Blue Bird Corporation"
   },
   "BLBLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5280484460.73603,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5197242786.17127,
     "name": "Bilibili Inc"
   },
   "BLBRF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 18560397763.0,
     "name": "Bloomberry Resorts Corp"
   },
   "BLCAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 368134733.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 375424522.0,
     "name": "Black Cat Syndicate Ltd"
   },
   "BLCO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7046273002.955611,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6788874845.589041,
     "name": "Bausch + Lomb Corp"
   },
   "BLDP": {
@@ -9695,663 +9705,758 @@
     "name": "Ballard Power Systems Inc"
   },
   "BLDR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5159723013.339254,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5134973778.908312,
     "name": "Builders FirstSource Inc"
   },
   "BLDV": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4870.59,
     "name": "Blue Diamond Ventures Inc"
   },
   "BLEG": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 92740.7,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 92740.00000000001,
     "name": "Branded Legacy Inc"
   },
   "BLEVF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 566.369,
     "name": "Beleave Inc"
   },
   "BLFE": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4829.0,
     "name": "Biolife Sciences Inc"
   },
   "BLFR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 702703.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 145972.0,
     "name": "BlueFire Equipment Corp"
   },
   "BLGO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17260634.97175141,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 17260633.538461536,
     "name": "BioLargo Inc"
   },
   "BLGVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1101767.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1170627.0,
     "name": "Belgravia Hartford Capital Inc"
   },
   "BLHEF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 9068400000.0,
     "name": "Baloise Holding AG"
   },
   "BLHI": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2623.2000000000003,
     "name": "Blue Holdings Inc"
   },
   "BLHK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 135772380.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 135772379.49579832,
     "name": "Blueharbor Bank"
   },
   "BLHWF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9562799327.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9445954834.0,
     "name": "Belimo Holding AG"
   },
   "BLIAQ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3561700.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1368219.0,
     "name": "BB Liquidating Inc"
   },
   "BLIBQ": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3561700.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1368219.0,
     "name": "BB Liquidating Inc"
   },
   "BLIDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 125627655029.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 121676922816.0,
     "name": "Boliden AB"
   },
   "BLIN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7616626.866920781,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7345729.24995786,
     "name": "Bridgeline Digital Inc"
   },
   "BLITF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4340000.0,
     "name": "i3 Interactive Inc"
   },
   "BLIV": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 39113286.0143198,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 36831677.21538462,
     "name": "Belive Holdings"
   },
   "BLK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 171935259579.45456,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 177105642269.20932,
     "name": "BlackRock, Inc."
   },
   "BLKB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2125251832.55896,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2114456950.7291102,
     "name": "Blackbaud, Inc."
   },
   "BLKCF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 122.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 122.357,
     "name": "Global Gaming Technologies Corp"
   },
   "BLKHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1788304466.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1806932619.0,
     "name": "Build King Holdings Ltd"
   },
   "BLLB": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5122418.512820513,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5883859.934210527,
     "name": "Bell Buckle Holdings Inc"
   },
   "BLLN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4306902346.072868,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4713944358.063633,
     "name": "BillionToOne, Inc."
   },
   "BLLQF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3251398895.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3337465483.0,
     "name": "Bell Equipment Ltd"
   },
   "BLLYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 34665384.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 34333128.0,
     "name": "80 Mile PLC"
   },
   "BLMC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11407626.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12393000.0,
     "name": "Biloxi Marsh Lands Corp"
   },
   "BLMGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 314132825.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 308897252.0,
     "name": "Ballard Mining Ltd"
   },
   "BLMH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4130274.6714285715,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4729321.19205298,
     "name": "Blum Holdings Inc"
   },
   "BLMIF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 111043933411.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 108396541035.0,
     "name": "Bank Leumi Le Israel BM"
   },
   "BLMN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 825366781.0556079,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 901257646.1876268,
     "name": "Bloomin' Brands Inc"
   },
   "BLMS": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 12894.640000000001,
     "name": "Bloomios Inc"
   },
   "BLMWF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 36915149.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 36404438.0,
     "name": "Blumetric Environmental Inc"
   },
   "BLNC": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 52474600.0,
     "name": "Balance Labs Inc"
   },
   "BLND": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 163215010.97061318,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 154113099.85479954,
     "name": "Blend Labs, Inc."
   },
   "BLNE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8629042.169117646,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8533163.51772152,
     "name": "Beeline Holdings Inc"
   },
   "BLNH": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 0.0,
     "name": "Blue Line Holdings Inc"
   },
   "BLNK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 18585749.724770643,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 21733005.26717557,
     "name": "Blink Charging Co"
   },
   "BLONF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1950000.0,
     "name": "CO2 GRO Inc"
   },
   "BLOZF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 38800996.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 37569219.0,
     "name": "Cannabix Technologies Inc"
   },
   "BLPG": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 330006.0,
     "name": "Blue Line Protection Group Inc"
   },
   "BLPTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 81123363.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 82112671.0,
     "name": "Buffalo Potash Corp"
   },
   "BLQC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 253724.14285714284,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 207207.93333333335,
     "name": "BlockQuarry Corp"
   },
   "BLRDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 21674634640.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 19896394043.0,
     "name": "Billerud AB (publ)"
   },
   "BLRK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 177675000.00000003,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 177505203.23212534,
     "name": "Bluerock Acquisition Corp"
   },
   "BLRZF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 88252.0,
     "name": "Blackhawk Growth Corp"
   },
   "BLSFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 14174563136.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 14586308180.0,
     "name": "BlueScope Steel Ltd"
   },
   "BLSH": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3323181791.5462656,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3611761739.638091,
     "name": "Bullish"
   },
   "BLSIF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7301446.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6490174.0,
     "name": "Britannia Life Sciences Inc"
   },
   "BLSM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 333741526.0135135,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 413203798.8988989,
     "name": "BlossomHill Therapeutics Inc"
   },
   "BLSP": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2933623.499999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1955748.9999999998,
     "name": "Blue Sphere Corp"
   },
   "BLSRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 9832415.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 9534463.0,
     "name": "Blast Resources Inc"
   },
   "BLSTF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 34123197.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 37535518.0,
     "name": "Blackstone Minerals Ltd"
   },
   "BLSYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 100388936234.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 98529881859.0,
     "name": "Bellsystem24 Holdings Inc"
   },
   "BLTH": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 273321.0,
     "name": "American Battery Materials Inc"
   },
   "BLUGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 142848153.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 145690900.0,
     "name": "BluEnergies Ltd"
   },
   "BLUU": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3727.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3727.1587,
     "name": "Blue Water Global Group Inc"
   },
   "BLUW": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 338587827.00619936,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 338603985.00815064,
     "name": "Blue Water Acquisition Corp III"
   },
   "BLVDF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 4052061.0,
     "name": "BLOK Digital Ltd"
   },
   "BLWYF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2251464375.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2306539333.0,
     "name": "Bellway PLC"
   },
   "BLX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1725038299.2799664,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1775039358.3505592,
     "name": "Bladex Inc"
   },
   "BLYQ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1970.0,
     "name": "Bally Corp"
   },
   "BLZE": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 564376026.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 632632004.4292036,
     "name": "Backblaze Inc"
   },
   "BLZR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 355093747.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 355437504.99999994,
     "name": "Trailblazer Acquisition Corp."
   },
   "BMBL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 929148106.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 930696721.9999999,
     "name": "Bumble Inc."
   },
   "BMBLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 30731422781.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 30887096136.0,
     "name": "Brambles Ltd"
   },
   "BMBN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 193549345.33302647,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 193549349.18405545,
     "name": "Benchmark Bankshares Inc"
   },
   "BMBRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 460082651367.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 453857306213.0,
     "name": "BIM Birlesik Magazalar AS"
   },
   "BMCLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3967592682.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3687055857.0,
     "name": "BAIC Motor Corp Ltd"
   },
   "BMCS": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 20535.600000000002,
     "name": "BMCS Sumcoin Index Fund Inc"
   },
   "BMDPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 32468536629.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 31399012699.0,
     "name": "Banca Monte dei Paschi di Siena SpA"
   },
   "BMEA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 34522088.17829458,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 36418985.07313495,
     "name": "Biomea Fusion, Inc."
   },
   "BMGL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5364933.714212351,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4800596.951059265,
     "name": "Basel Medical Group Ltd"
   },
   "BMGP": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 126.49600000000001,
     "name": "Biomagnetics Diagnostics Corp"
   },
   "BMHL": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 98252564.99999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 102080590.0,
     "name": "Bluemount Holdings Ltd"
   },
   "BMI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4325108041.597621,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4396517200.113078,
     "name": "Badger Meter, Inc."
   },
   "BMKDF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 44723042.0,
     "name": "BioMark Diagnostics Inc"
   },
   "BMLKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 151267328835.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 149023561287.0,
     "name": "BML Inc"
   },
   "BMLQF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 201172439.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 207003519.0,
     "name": "Boab Metals Ltd"
   },
   "BMM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 347486532.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 313828896.0,
     "name": "Blue Moon Metals Inc"
   },
   "BMMJ": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 3730000.0,
     "name": "Body and Mind Inc"
   },
   "BMMKF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5583220.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5038515.0,
     "name": "Bayan Mining and Minerals Ltd"
   },
   "BMMX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 211554995.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 216979477.0,
     "name": "Black Mammoth Metals Corp"
   },
   "BMNDF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 23250000.0,
     "name": "Biomind Labs Inc"
   },
   "BMNM": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 28402269.37172775,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 26907413.563636363,
     "name": "Bimini Capital Management Inc"
   },
   "BMNR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 6803257990.588859,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7836901757.687617,
     "name": "BitMine Immersion Technologies, Inc."
   },
   "BMO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 145549381944.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 144141368022.0,
     "name": "Bank of Montreal"
   },
   "BMONF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 17503884539.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 16753718133.999998,
     "name": "Blue Moon Group Holdings Ltd"
   },
   "BMR": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 14132166.801619435,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 14596510.252033452,
     "name": "Beamr Imaging Ltd"
   },
   "BMRA": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5288812.601626015,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 5150843.345454545,
     "name": "Biomerica Inc"
   },
   "BMRC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 371615984.8336915,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 382965497.2896791,
     "name": "Bank of Marin Bancorp"
   },
   "BMRMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3579432461.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3591690791.0,
     "name": "Societe Anonyme des Bains de Mer et du Cercle des Etrangers a Monaco SA"
   },
   "BMRN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12727680257.752892,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12656013240.304604,
     "name": "BioMarin Pharmaceutical Inc."
   },
   "BMRPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3560912840.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3504582021.0,
     "name": "B&M European Value Retail PLC"
   },
   "BMSPF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 131032.00000000004,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 131032.00000000001,
     "name": "Biomass Secure Power Inc"
   },
   "BMTHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 1610000014.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1600000024.0,
     "name": "Best Mart 360 Holdings Ltd"
   },
   "BMTM": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 635584.0,
     "name": "Bright Mountain Media Inc"
   },
   "BMVLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1176359.0,
     "name": "Bluebird Mining Ventures Ltd"
   },
   "BMVVF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2491185.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1743829.0,
     "name": "Bathurst Metals Corp"
   },
   "BMXC": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1102500.0,
     "name": "Bemax Inc"
   },
   "BMXI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 2413389.7058823532,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1941973.8676923076,
     "name": "Brookmount Explorations Inc"
   },
   "BMXMF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 10803148773.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11039283173.0,
     "name": "Biomerieux SA"
   },
   "BMY": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 109358588996.38235,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 110237546137.79518,
     "name": "Bristol-Myers Squibb Company"
   },
   "BN": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 70879494247.97728,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 72040878684.21632,
     "name": "Brookfield Corporation"
   },
   "BNAI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 117425887.5721187,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 123320146.59627329,
     "name": "Brand Engagement Network Inc"
   },
   "BNBX": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 210705.26456798395,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 227081.24489795923,
     "name": "BNB Plus Corp"
   },
   "BNC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 109251772.49122807,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 126325813.91869916,
     "name": "BNB Standard Corp"
   },
   "BNCC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 112495255.50758192,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 112495250.64070107,
     "name": "BNCCorp Inc"
   },
   "BNCZF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 20541855904.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 20148854641.0,
     "name": "Banco BPM SpA"
   },
   "BNDSF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 16084023237.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 15592871965.0,
     "name": "Banco de Sabadell SA"
   },
   "BNED": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 584339490.161875,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 579820510.936709,
     "name": "Barnes & Noble Education Inc"
   },
   "BNEFF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 192565075.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 190409498.0,
     "name": "Bonterra Energy Corp"
   },
   "BNET": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 5230496.138613861,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7401152.143533122,
     "name": "Bion Environmental Technologies Inc"
   },
   "BNGI": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 8061.489999999999,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 8061.000000000001,
     "name": "Bangi Inc"
   },
   "BNGLF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 15866268.0,
     "name": "Bengal Energy Ltd"
   },
   "BNGO": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 13151059.382349923,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12695017.5,
     "name": "Bionano Genomics, Inc."
   },
   "BNGRF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 724153357.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 726896373.0,
     "name": "Savencia SA"
   },
   "BNHUF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 12227918625.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 12079057007.0,
     "name": "Bonheur ASA"
   },
   "BNJAF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 3237556825.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 3246121782.0,
     "name": "Banijay Group NV"
   },
   "BNKHF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 464145113008.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 452937950363.0,
     "name": "BOC Hong Kong Holdings Ltd"
   },
   "BNKK": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7038986.641666666,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11501331.034482758,
     "name": "Bonk Inc"
   },
   "BNKL": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 1248.03,
     "name": "Bionik Laboratories Corp"
   },
   "BNMDF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 15186344125.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 14788061480.0,
     "name": "Banca Mediolanum SpA"
   },
   "BNNLF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 994618093.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1023309088.0,
     "name": "Bannerman Energy Ltd"
   },
   "BNPEF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 4841974843750.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 4778264648438.0,
     "name": "Pt Astrindo Nusantara Infrastruktur Tbk"
   },
   "BNPQF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 101351650940.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 98689440042.0,
     "name": "BNP Paribas SA"
   },
   "BNS": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 136040300369.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 136294399261.00002,
     "name": "Bank of Nova Scotia"
   },
   "BNSOF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 11657249.000000002,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 11025814.102439025,
     "name": "Bonso Electronics International Inc"
   },
   "BNTC": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 263763198.56746528,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 279114504.5822102,
     "name": "Benitec Biopharma Inc"
   },
   "BNTGF": {
-    "fetched_at": 1797396167.0238593,
-    "market_cap": 7739055932.0,
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 7646649380.0,
     "name": "Brenntag SE"
   },
   "BNTRF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 19005227.0,
     "name": "Benton Resources Inc"
   },
   "BNVIF": {
-    "fetched_at": 1797396167.0238593,
+    "fetched_at": 1797610128.5228388,
     "market_cap": 2260000.0,
     "name": "Binovi Technologies Corp"
+  },
+  "BNVVF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2484816162.0,
+    "name": "Bonava AB (publ)"
+  },
+  "BNXR": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 24.63,
+    "name": "Brinx Resources Ltd"
+  },
+  "BNXTF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 24496769.0,
+    "name": "BioNxt Solutions Inc"
+  },
+  "BNXYF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 183871205353.0,
+    "name": "Open Up Group Inc"
+  },
+  "BNY": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 93748222196.84177,
+    "name": "Bank of New York Mellon Corp"
+  },
+  "BNYN": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 1505.4868,
+    "name": "Banyan Corp"
+  },
+  "BOBS": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2484675956.7386827,
+    "name": "Bob's Discount Furniture, Inc"
+  },
+  "BOC": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 394890633.95089287,
+    "name": "Boston Omaha Corp"
+  },
+  "BOCOF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 52138123.0,
+    "name": "Bougainville Copper Ltd"
+  },
+  "BODI": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 13112585.46153846,
+    "name": "Beachbody Company, Inc"
+  },
+  "BOEUF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 23972745850.0,
+    "name": "Bonesupport Holding AB"
+  },
+  "BOF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 32802241.60843373,
+    "name": "BranchOut Food Inc"
+  },
+  "BOH": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2234902155.292259,
+    "name": "Bank of Hawaii Corporation"
+  },
+  "BOIRF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 342487917.0,
+    "name": "Boiron SA"
+  },
+  "BOIVF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 10674840595.0,
+    "name": "Bollore SE"
+  },
+  "BOKF": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 6691363929.983235,
+    "name": "BOK Financial Corp"
+  },
+  "BOLB": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 2690000.0,
+    "name": "BOL Bancshares Inc"
+  },
+  "BOLD": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 64194211.03448276,
+    "name": "Boundless Bio, Inc."
+  },
+  "BOLL": {
+    "fetched_at": 1797610128.5228388,
+    "market_cap": 73960000.0,
+    "name": "Bollinger Industries Inc"
   }
 }
