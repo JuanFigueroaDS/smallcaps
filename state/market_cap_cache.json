@@ -4109,11 +4109,6 @@
     "market_cap": 4919.0,
     "name": "Andiamo Corpration"
   },
-  "ANDMD": {
-    "fetched_at": 1797882295.6079028,
-    "market_cap": 22531496.0,
-    "name": "Andromeda Metals Ltd"
-  },
   "ANDMF": {
     "fetched_at": 1798045766.8135457,
     "market_cap": 22531496.0,
@@ -4903,11 +4898,6 @@
     "fetched_at": 1798045766.8135457,
     "market_cap": 6390924158.0,
     "name": "Algonquin Power & Utilities Corp."
-  },
-  "AQPW": {
-    "fetched_at": 1797882295.6079028,
-    "market_cap": 740000.0,
-    "name": "Golden Ally Lifetech Group Inc"
   },
   "AQQRF": {
     "fetched_at": 1798045766.8135457,
