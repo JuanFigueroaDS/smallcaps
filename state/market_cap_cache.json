@@ -8149,11 +8149,6 @@
     "market_cap": 46397997676.0,
     "name": "Becle SAB de CV"
   },
-  "BCCQ": {
-    "fetched_at": 1797960521.5503862,
-    "market_cap": 347415000.0,
-    "name": "Bleichroeder Acquisition Corp III"
-  },
   "BCDA": {
     "fetched_at": 1798132158.8111918,
     "market_cap": 8417163.0,
@@ -8628,11 +8623,6 @@
     "fetched_at": 1798132158.8111918,
     "market_cap": 15814318743.0,
     "name": "Brookfield Renewable Partners LP"
-  },
-  "BEPC": {
-    "fetched_at": 1797960521.5503862,
-    "market_cap": 5484472624.3792925,
-    "name": "Brhc Holdings Ltd"
   },
   "BEPTF": {
     "fetched_at": 1798132158.8111918,
@@ -10403,20 +10393,5 @@
     "fetched_at": 1798132158.8111918,
     "market_cap": 50132812.0,
     "name": "Bougainville Copper Ltd"
-  },
-  "BODI": {
-    "fetched_at": 1797960521.5503862,
-    "market_cap": 13185635.305555554,
-    "name": "Beachbody Company, Inc"
-  },
-  "BOEUF": {
-    "fetched_at": 1797960521.5503862,
-    "market_cap": 21377894091.0,
-    "name": "Bonesupport Holding AB"
-  },
-  "BOF": {
-    "fetched_at": 1797960521.5503862,
-    "market_cap": 34962870.59171598,
-    "name": "BranchOut Food Inc"
   }
 }
