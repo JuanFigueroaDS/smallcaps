@@ -3834,11 +3834,6 @@
     "market_cap": 26850000.0,
     "name": "American Future Fuel Corp"
   },
-  "AMOSD": {
-    "fetched_at": 1798045766.8135457,
-    "market_cap": 10052001.0,
-    "name": "Atomos Ltd"
-  },
   "AMOSF": {
     "fetched_at": 1798301525.4324334,
     "market_cap": 9307408.0,
@@ -5583,16 +5578,6 @@
     "fetched_at": 1798301525.4324334,
     "market_cap": 39375197.0,
     "name": "Argosy Minerals Ltd"
-  },
-  "ARYTF": {
-    "fetched_at": 1798045766.8135457,
-    "market_cap": 1318696055.0,
-    "name": "ARYT INDUSTRIES LTD."
-  },
-  "ARZGF": {
-    "fetched_at": 1798045766.8135457,
-    "market_cap": 67461299843.99999,
-    "name": "Assicurazioni Generali SpA"
   },
   "ARZTF": {
     "fetched_at": 1798132158.8111918,
